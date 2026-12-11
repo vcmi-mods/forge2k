@@ -74,7 +74,7 @@
 			},
 
 			"onePunch" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "destruction",
 				"val" : 50,
 				"addInfo" : {
@@ -209,7 +209,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "deathStare",
 					//					"val" : 10,
 					"addInfo" : {
