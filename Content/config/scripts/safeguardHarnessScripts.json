@@ -1,0 +1,13 @@
+{
+	"safeguardHarness": {
+		"implements": "battleEvent",
+		"script": "forge2k/safeguardHarness",
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Safeguard’s Harness}\nThe defending hero receives additional combat bonuses while defending this town.",
+		"priority": 100
+	}
+}

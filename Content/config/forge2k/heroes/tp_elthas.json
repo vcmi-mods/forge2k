@@ -1,68 +1,61 @@
 {
-	"tp_elthas2k" : {
-		"class" : "technoJunk2k",
-		"female" : false,
-		"texts" : {
-			"name" : "Elthas",
-			"biography" : "Elthas made his name when he developed extremely efficient means of blowing up large swaths of land. This made it easier to access buried vaults of the Ancients and a wealth of underground resources, so ravenously consumed by the furnaces of the Heavenly Forge.",
-			"specialty" : {
-				"description" : "Casts Inferno with 50 additional damage and with slightly increased effect (1% per hero level / target creature tier).",
-				"tooltip" : "Spell Bonus: Inferno",
-				"name" : "Inferno"
+	"tp_elthas2k": {
+		"class": "technoJunk2k",
+		"female": false,
+		"texts": {
+			"name": "Elthas",
+			"biography": "Elthas made his name when he developed extremely efficient means of blowing up large swaths of land. This made it easier to access buried vaults of the Ancients and a wealth of underground resources, so ravenously consumed by the furnaces of the Heavenly Forge.",
+			"specialty": {
+				"description": "Casts Inferno with a 50% bonus to its effect, plus 1% for every full N hero levels, where N is the target creature level. These two bonuses multiply.",
+				"tooltip": "Spell Bonus: Inferno",
+				"name": "Inferno"
 			}
 		},
-
-		"images" : {
-			"specialtySmall" : "forge2k/heroes/elthas/spec-small",
-			"specialtyLarge" : "forge2k/heroes/elthas/spec-large",
-			"large" : "forge2k/heroes/elthas/portrait-large",
-			"small" : "forge2k/heroes/elthas/portrait-small"
+		"images": {
+			"specialtySmall": "forge2k/heroes/elthas/spec-small",
+			"specialtyLarge": "forge2k/heroes/elthas/spec-large",
+			"large": "forge2k/heroes/elthas/portrait-large",
+			"small": "forge2k/heroes/elthas/portrait-small"
 		},
-		"army" : [
+		"army": [
 			{
-				"creature" : "gruntSoldier2k",
-				"max" : 15,
-				"min" : 15
+				"creature": "gruntSoldier2k",
+				"max": 15,
+				"min": 15
 			},
 			{
-				"creature" : "cyberDead2k",
-				"max" : 7,
-				"min" : 7
+				"creature": "cyberDead2k",
+				"max": 7,
+				"min": 7
 			},
 			{
-				"creature" : "pyro2k",
-				"max" : 4,
-				"min" : 4
+				"creature": "pyro2k",
+				"max": 4,
+				"min": 4
 			}
 		],
-
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "wisdom"
+				"level": "basic",
+				"skill": "wisdom"
 			},
 			{
-				"level" : "basic",
-				"skill" : "fireMagic"
+				"level": "basic",
+				"skill": "fireMagic"
 			}
 		],
-
-		"spellbook" : [
+		"spellbook": [
 			"inferno"
 		],
-		"specialty" : {
-			"bonuses" : {
-				"inferno50plus" : {
-					"subtype" : "inferno",
-					"type" : "SPECIFIC_SPELL_DAMAGE",
-					"val" : 50,
-					"valueType" : "BASE_NUMBER"
-				},
-				"inferno" : {
-					"subtype" : "inferno",
-					"type" : "SPECIAL_SPELL_SCALING",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 1
+		"specialty": {
+			"spellScalingPercentage": "inferno",
+			"spellScalingVal": 1,
+			"bonuses": {
+				"inferno50plus": {
+					"subtype": "inferno",
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"val": 50,
+					"valueType": "BASE_NUMBER"
 				}
 			}
 		}

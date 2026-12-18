@@ -1,0 +1,19 @@
+{
+  "name": "Enhanced War Machines – HPP carts",
+  "description": "Extends Cart Armory and +5 ammunition for Forge shooters to upgraded HPP Ammo Carts.",
+  "author": "Forge2k compatibility audit",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "depends": [
+    "enhanced-war-machines-i.hppcart"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "factions": [
+    "config/forge2k/factions.json"
+  ],
+  "artifacts": [
+    "config/forge2k/artifacts.json"
+  ]
+}

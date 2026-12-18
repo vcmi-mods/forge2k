@@ -1,0 +1,53 @@
+{
+  "gruntSoldier2k": {
+    "description": "Light rifle infantry.\n\n{Veterans}\nRank 5: no distance penalty. Rank 8: double shot if ammunition permits.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "footSoldier2k": {
+    "description": "Versatile infantry that can shoot while engaged in melee.\n\n{Veterans}\nRank 5: no melee penalty. Rank 10: no distance penalty.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "cyberDead2k": {
+    "description": "Cybernetic undead built to hold the line.\n\n{Veterans}\nRanks 1–10: self-repair 5–30 HP. Rank 8: 15% physical damage reduction.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "cyberZombie2k": {
+    "description": "Undead assault troops. Cyber Bloodlust grants +10 attack against living targets on the opening strike.\n\n{Veterans}\nRank 8: extra melee attack if a creature dies and both stacks survive.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "pyro2k": {
+    "description": "Flamethrower infantry. Breath attack may hit allies; 25% fire spell damage reduction.\n\n{Veterans}\nDouble damage chance rises to 40%. Rank 8: wider flame attack.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "pyromaniac2k": {
+    "description": "Advanced flamethrower infantry with 50% fire spell damage reduction.\n\n{Veterans}\nDouble damage chance rises to 50%; fire spell damage reduction reaches 100% at rank 10.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "stringer2k": {
+    "description": "Rocket infantry specializing in counterbattery fire.\n\n{Veterans}\nLayered Weakness/Disrupting Ray chance rises to 70%. Rank 6: ranged retaliation. Rank 8: no wall penalty.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "bruiser2k": {
+    "description": "Heavy rocket support: 20% chance of Meteor Shower on attack.\n\n{Veterans}\nLayered weakening spells reach 70%. Meteor Shower gains 1 damage per creature per rank. Rank 8: blocks ranged retaliation.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "heavystringer2k": {
+    "description": "Special rocket artillery with no distance or melee penalty and 20% Meteor Shower chance. Not in the standard town lineup.\n\n{Veterans}\nLayered weakening spells reach 70%. Ranks 4/7/10: +2/+4/+6 shots. Rank 7: nonadjacent shots also hit adjacent enemies.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "jumpSoldier2k": {
+    "description": "Jetpack infantry: flying and immune to Slow.\n\n{Veterans}\nPhysical damage reduction reaches 30%. Rank 6: optional return after melee attack.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "jumpTrooper2k": {
+    "description": "Advanced jetpack assault infantry: flying and immune to Slow.\n\n{Veterans}\nPhysical damage reduction reaches 40%. Rank 5: +3% base melee damage per hex; rank 8: +5%.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "nagaTank2k": {
+    "description": "Heavy armored fighter: fearless, blocks retaliation.\n\n{Veterans}\nRank 5: +4 defense when defending; rank 8: +8 and charge immunity.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "nagaHeavy2k": {
+    "description": "Heavy assault armor: fearless, blocks retaliation and immune to Land Mine.\n\n{Veterans}\nRanks 4/7/10: ignores 10/20/30% of enemy defense in melee (engine rounding applies).\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "juggernaut2k": {
+    "description": "Nonliving combat machine with unlimited retaliations.\n\n{Veterans}\nRank 4: blocks retaliation. Rank 7: retaliates before incoming melee hit. Rank 8: 20% double damage chance.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "dreadnought2k": {
+    "description": "Elite nonliving combat machine with unlimited retaliations and 50% Destruction chance (one creature).\n\n{Veterans}\nRank 4: blocks retaliation. Rank 6: 20% double damage chance. Rank 8: Death Stare 10%. Optional Historical Mechanics changes Destruction.\n\n{Cyber Abomination}\nNon-Forge units in the hero’s army suffer -1 morale (not cumulative)."
+  },
+  "commstringer2k": {
+    "description": "Commander with targeted Disease: -2 attack and defense. Shooting can be learned through commander development."
+  },
+  "supplyCart2k": {
+    "description": "War machine. While alive, adds 35% base ranged damage to allied shooters, additive with Archery. Does not supply unlimited ammunition."
+  }
+}

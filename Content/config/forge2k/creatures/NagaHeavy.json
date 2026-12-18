@@ -5,8 +5,8 @@
 			"min" : 4
 		},
 		"faction" : "forge2k",
-		"aiValue" : 2809,
-		"fightValue" : 2137,
+		"aiValue" : 3550,
+		"fightValue" : 3080,
 		"attack" : 18,
 		"defense" : 20,
 		"hitPoints" : 130,
@@ -26,8 +26,8 @@
 				"walk" : 1
 			},
 			"map" : "forge2k/map/heavytank.def",
-			"iconSmall" : "forge2k/iconsSmall/CPrS208F.bmp",
-			"iconLarge" : "forge2k/iconsBig/CPrL208B.bmp",
+			"iconSmall" : "forge2k/iconsSmall/CPRS208F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL208B.png",
 			"timeBetweenFidgets" : 1
 		},
 		"doubleWide" : true,
@@ -192,6 +192,26 @@
 					2,
 					3,
 					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION",
+					"effectRange": "ONLY_MELEE_FIGHT",
+					"description": "{Armor Piercing}\nIgnores part of enemy defense in melee (%).",
+					"icon": "forge2k/icons/bonusIcons/e_rdef.png"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					10,
+					10,
+					10,
+					20,
+					20,
+					20,
+					30
 				]
 			}
 		]

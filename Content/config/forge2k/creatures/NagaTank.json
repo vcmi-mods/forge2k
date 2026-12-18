@@ -5,8 +5,8 @@
 			"min" : 4
 		},
 		"faction" : "forge2k",
-		"aiValue" : 2449,
-		"fightValue" : 2137,
+		"aiValue" : 2560,
+		"fightValue" : 2440,
 		"attack" : 18,
 		"defense" : 15,
 		"hitPoints" : 130,
@@ -26,8 +26,8 @@
 				"walk" : 1
 			},
 			"map" : "forge2k/map/tank.def",
-			"iconSmall" : "forge2k/iconsSmall/CPRS207F.bmp",
-			"iconLarge" : "forge2k/iconsBig/CPrL207B.bmp",
+			"iconSmall" : "forge2k/iconsSmall/CPRS207F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL207B.png",
 			"timeBetweenFidgets" : 1
 		},
 		"doubleWide" : true,
@@ -177,6 +177,45 @@
 					2,
 					3,
 					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "DEFENSIVE_STANCE",
+					"description": "{Defensive Position}\nExtra defense when defending.",
+					"icon": "forge2k/icons/bonusIcons/defenceformation.png"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					4,
+					4,
+					4,
+					8,
+					8,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"val": 1,
+					"description": "{Anti-Charge Plating}\nIgnores extra charge damage.",
+					"icon": "forge2k/icons/bonusIcons/ChargeImmune.png"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
 				]
 			}
 		]

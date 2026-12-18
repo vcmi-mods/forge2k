@@ -16,7 +16,7 @@
 			],
 			"defaultTavern" : 5,
 			"tavernVideo" : "TAVERN.BIK",
-			"guildBackground" : "TPMAGE.bmp",
+			"guildBackground" : "TPMage",
 			"townBackground" : "forge2k/town-screen/background",
 			"guildWindow" : "forge2k/town-screen/mage-guild",
 			"hallBackground" : "forge2k/TownHallForge",
@@ -143,22 +143,22 @@
 			"icons" : {
 				"village" : {
 					"normal" : {
-						"small" : "forge2k/icons/hall-small.bmp",
-						"large" : "forge2k/icons/hall-big.bmp"
+						"small" : "forge2k/icons/hall-small.png",
+						"large" : "forge2k/icons/hall-big.png"
 					},
 					"built" : {
-						"small" : "forge2k/icons/hall-builded-small.bmp",
-						"large" : "forge2k/icons/hall-builded-big.bmp"
+						"small" : "forge2k/icons/hall-builded-small.png",
+						"large" : "forge2k/icons/hall-builded-big.png"
 					}
 				},
 				"fort" : {
 					"normal" : {
-						"small" : "forge2k/icons/fort-small.bmp",
-						"large" : "forge2k/icons/fort-big.bmp"
+						"small" : "forge2k/icons/fort-small.png",
+						"large" : "forge2k/icons/fort-big.png"
 					},
 					"built" : {
-						"small" : "forge2k/icons/fort-builded-small.bmp",
-						"large" : "forge2k/icons/fort-builded-big.bmp"
+						"small" : "forge2k/icons/fort-builded-small.png",
+						"large" : "forge2k/icons/fort-builded-big.png"
 					}
 				}
 			},

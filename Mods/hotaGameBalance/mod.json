@@ -1,0 +1,48 @@
+{
+	"name": "HotA GameBalance - Hero Specialties",
+	"description": "Applies the matching Horn of the Abyss hero specialty scaling to Forge heroes. Requires hota.gameBalance.heroes. Keeps Forge-specific bonuses and armies.",
+	"version": "1.0.0",
+	"modType": "Mechanics",
+	"depends": [
+		"hota.gameBalance.heroes"
+	],
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"heroes": [
+		"config/forge2k/heroSpecialties.json"
+	],
+	"english": {
+		"translations": [
+			"translations/english.json"
+		]
+	},
+	"polish": {
+		"translations": [
+			"translations/polish.json"
+		],
+		"name": "HotA GameBalance - specjalizacje bohaterów",
+		"description": "Dostosowuje skalowanie specjalizacji Forge do odpowiedników w HotA. Zachowuje unikatowe zdolności i armie Forge."
+	},
+	"german": {
+		"translations": [
+			"translations/german.json"
+		]
+	},
+	"russian": {
+		"translations": [
+			"translations/russian.json"
+		]
+	},
+	"ukrainian": {
+		"translations": [
+			"translations/ukrainian.json"
+		]
+	},
+	"chinese": {
+		"translations": [
+			"translations/chinese.json"
+		]
+	},
+	"author": "Forge2k compatibility audit, based on HotA GameBalance"
+}

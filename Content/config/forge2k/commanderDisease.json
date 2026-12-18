@@ -1,0 +1,65 @@
+{
+	"commanderDisease2k": {
+		"type": "ability",
+		"name": "Disease",
+		"targetType": "CREATURE",
+		"level": 2,
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {
+			"affect": [
+				"SP05_"
+			]
+		},
+		"sounds": {
+			"cast": "DISEASE"
+		},
+		"flags": {
+			"negative": true
+		},
+		"levels": {
+			"base": {
+				"description": "{Disease}\nReduces the Attack and Defense of a selected living enemy stack by 2. Duration increases with the commander’s magic skill.",
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"illness": {
+						"type": "forge2k:commanderDiseaseEffect"
+					}
+				},
+				"power": 0
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"targetCondition": {
+			"noneOf": {
+				"core:bonus.NON_LIVING": "normal",
+				"core:bonus.MECHANICAL": "normal",
+				"core:bonus.SIEGE_WEAPON": "absolute",
+				"core:bonus.UNDEAD": "normal",
+				"originalDiseaseImmunity": {
+					"type": "bonus",
+					"mode": "normal",
+					"bonusType": "SPELL_IMMUNITY",
+					"bonusSubtype": "core:disease"
+				}
+			}
+		},
+		"gainChance": {},
+		"graphics": {
+			"iconEffect": "forge2k/icons/bonusIcons/diseaseattack.png"
+		}
+	}
+}

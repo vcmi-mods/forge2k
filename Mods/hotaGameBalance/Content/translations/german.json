@@ -1,0 +1,12 @@
+{
+	"hero.forge2k.cyb_sprinter2k.specialty.description": "Erhöht die Geschwindigkeit von Grunzer und Soldaten um 1 und ihren Basisangriff und ihre Basisverteidigung um 10% je 1 volle Heldenstufe(n) (aufgerundet).",
+	"hero.forge2k.cyb_singhell2k.specialty.description": "Erhöht die Geschwindigkeit von Cyber-Tod und Cyber-Zombies um 1 und ihren Basisangriff und ihre Basisverteidigung um 20% je 2 volle Heldenstufe(n) (aufgerundet).",
+	"hero.forge2k.cyb_flamius2k.specialty.description": "Erhöht die Geschwindigkeit von Brandstifter und Pyromanen um 1 und ihren Basisangriff und ihre Basisverteidigung um 20% je 3 volle Heldenstufe(n) (aufgerundet).",
+	"hero.forge2k.cyb_rengust2k.specialty.description": "Erhöht die Geschwindigkeit von Kanoniere und Bombardiere um 1 und ihren Basisangriff und ihre Basisverteidigung um 20% je 4 volle Heldenstufe(n) (aufgerundet).",
+	"hero.forge2k.cyb_jules2k.specialty.description": "Erhöht die Geschwindigkeit von Himmelsstürmer und Himmelsritter um 1 und ihren Basisangriff und ihre Basisverteidigung um 20% je 5 volle Heldenstufe(n) (aufgerundet).",
+	"hero.forge2k.cyb_sunnith2k.specialty.description": "Erhöht die Geschwindigkeit von Panzer und Schwere Panzer um 1 und ihren Basisangriff und ihre Basisverteidigung um 20% je 6 volle Heldenstufe(n) (aufgerundet).",
+	"hero.forge2k.cyb_sturm2k.specialty.description": "Wirkt Meteorschauer immer auf Expertenstufe. Der Schaden steigt um 5% je volle N Heldenstufen, wobei N der Stufe der Zieleinheit entspricht.",
+	"hero.forge2k.tp_agar2k.specialty.description": "Wirkt Auferstehung mit 50% stärkerer Wirkung und einem zusätzlichen Multiplikator von 5% je volle N Heldenstufen, wobei N der Stufe der Zieleinheit entspricht.",
+	"hero.forge2k.tp_elthas2k.specialty.description": "Wirkt Inferno mit 50% stärkerer Wirkung und einem zusätzlichen Multiplikator von 10% je volle N Heldenstufen, wobei N der Stufe der Zieleinheit entspricht.",
+	"hero.forge2k.tp_leanne2k.specialty.description": "Wirkt Blitzschlag mit 50% stärkerer Wirkung und einem zusätzlichen Multiplikator von 10% je volle N Heldenstufen, wobei N der Stufe der Zieleinheit entspricht."
+}

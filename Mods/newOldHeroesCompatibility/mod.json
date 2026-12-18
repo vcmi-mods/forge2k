@@ -1,0 +1,16 @@
+{
+  "name": "New Old Heroes – Escaton",
+  "description": "Updates Escaton’s legacy bonus valueType without changing his specialty.",
+  "author": "Forge2k compatibility audit",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "depends": [
+    "new-old-heroes.noh-forge2k"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "heroes": [
+    "config/forge2k/heroes.json"
+  ]
+}

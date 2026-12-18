@@ -1,0 +1,15 @@
+{
+	"commanderDiseaseEffect": {
+		"implements": "spellEffect",
+		"script": "forge2k/commanderDiseaseEffect",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {}
+			},
+			"additionalProperties": false
+		}
+	}
+}

@@ -5,8 +5,8 @@
 			"min" : 3
 		},
 		"faction" : "forge2k",
-		"aiValue" : 8577,
-		"fightValue" : 6684,
+		"aiValue" : 8500,
+		"fightValue" : 7300,
 		"attack" : 25,
 		"defense" : 25,
 		"hitPoints" : 250,
@@ -27,8 +27,8 @@
 				"walk" : 1
 			},
 			"map" : "forge2k/map/jugger.def",
-			"iconSmall" : "forge2k/iconsSmall/CPrS209F.bmp",
-			"iconLarge" : "forge2k/iconsBig/CPrL209B.bmp",
+			"iconSmall" : "forge2k/iconsSmall/CPRS209F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL209B.png",
 			"timeBetweenFidgets" : 1
 		},
 		"doubleWide" : true,
@@ -175,7 +175,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "BLOCKS_RETALIATION"
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nEnemies cannot retaliate against its attacks.",
+					"icon": "forge2k/icons/bonusIcons/e_retail.png"
 				},
 				"values" : [
 					false,
@@ -192,7 +194,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "DOUBLE_DAMAGE_CHANCE"
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"description": "{Double Damage}\nChance to deal double damage (%).",
+					"icon": "forge2k/icons/bonusIcons/e_double.png"
 				},
 				"values" : [
 					0,
@@ -205,6 +209,27 @@
 					20,
 					20,
 					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "FIRST_STRIKE",
+					"subtype": "damageTypeMelee",
+					"val": 1,
+					"description": "{Predictive Counter}\nRetaliates before a melee hit if possible.",
+					"icon": "forge2k/icons/bonusIcons/firststrike.png"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
 				]
 			}
 		]

@@ -1,44 +1,44 @@
 {
-	"footSoldier2k" : {
-		"advMapAmount" : {
-			"max" : 25,
-			"min" : 15
+	"footSoldier2k": {
+		"advMapAmount": {
+			"max": 25,
+			"min": 15
 		},
-		"faction" : "forge2k",
-		"aiValue" : 177,
-		"fightValue" : 150,
-		"attack" : 5,
-		"defense" : 3,
-		"hitPoints" : 7,
-		"speed" : 6,
-		"cost" : {
-			"gold" : 120
+		"faction": "forge2k",
+		"aiValue": 120,
+		"fightValue": 90,
+		"attack": 5,
+		"defense": 3,
+		"hitPoints": 7,
+		"speed": 6,
+		"cost": {
+			"gold": 120
 		},
-		"damage" : {
-			"max" : 2,
-			"min" : 2
+		"damage": {
+			"max": 2,
+			"min": 2
 		},
-		"graphics" : {
-			"animation" : "forge2k/battle/CR198.def",
-			"animationTime" : {
-				"attack" : 1,
-				"idle" : 10,
-				"walk" : 1
+		"graphics": {
+			"animation": "forge2k/battle/CR198.def",
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
 			},
-			"map" : "forge2k/map/footsoldier.def",
-			"iconSmall" : "forge2k/iconsSmall/CPrS198F.bmp",
-			"iconLarge" : "forge2k/iconsBig/CPrL198B.bmp",
-			"timeBetweenFidgets" : 1,
-			"missile" : {
-				"ray" : [
+			"map": "forge2k/map/footsoldier.def",
+			"iconSmall": "forge2k/iconsSmall/CPrS198F.png",
+			"iconLarge": "forge2k/iconsBig/CPrL198B.png",
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"ray": [
 					{
-						"start" : [
+						"start": [
 							211,
 							64,
 							1,
 							200
 						],
-						"end" : [
+						"end": [
 							0,
 							162,
 							232,
@@ -46,13 +46,13 @@
 						]
 					},
 					{
-						"start" : [
+						"start": [
 							253,
 							160,
 							36,
 							200
 						],
-						"end" : [
+						"end": [
 							153,
 							217,
 							234,
@@ -60,13 +60,13 @@
 						]
 					},
 					{
-						"start" : [
+						"start": [
 							254,
 							237,
 							197,
 							200
 						],
-						"end" : [
+						"end": [
 							231,
 							245,
 							250,
@@ -74,13 +74,13 @@
 						]
 					},
 					{
-						"start" : [
+						"start": [
 							253,
 							160,
 							36,
 							200
 						],
-						"end" : [
+						"end": [
 							153,
 							217,
 							234,
@@ -88,13 +88,13 @@
 						]
 					},
 					{
-						"start" : [
+						"start": [
 							211,
 							64,
 							1,
 							200
 						],
-						"end" : [
+						"end": [
 							0,
 							162,
 							232,
@@ -102,15 +102,15 @@
 						]
 					}
 				],
-				"offset" : {
-					"upperX" : 28,
-					"upperY" : -80,
-					"middleX" : 34,
-					"middleY" : -58,
-					"lowerX" : -6,
-					"lowerY" : -5
+				"offset": {
+					"upperX": 28,
+					"upperY": -80,
+					"middleX": 34,
+					"middleY": -58,
+					"lowerX": -6,
+					"lowerY": -5
 				},
-				"frameAngles" : [
+				"frameAngles": [
 					0,
 					0,
 					0,
@@ -124,53 +124,52 @@
 					0,
 					0
 				],
-				"attackClimaxFrame" : 3
+				"attackClimaxFrame": 3
 			}
 		},
-
-		"growth" : 10,
-		"horde" : 6,
-		"level" : 1,
-		"shots" : 16,
-		"sound" : {
-			"attack" : "forge2k/gruntATTK.wav",
-			"defend" : "forge2k/gruntDFND.wav",
-			"killed" : "forge2k/gruntKILL.wav",
-			"move" : "forge2k/gruntMOVE.wav",
-			"wince" : "forge2k/gruntWNCE.wav",
-			"shoot" : "forge2k/gruntSHOT2.wav"
+		"growth": 10,
+		"horde": 6,
+		"level": 1,
+		"shots": 16,
+		"sound": {
+			"attack": "forge2k/gruntATTK.wav",
+			"defend": "forge2k/gruntDFND.wav",
+			"killed": "forge2k/gruntKILL.wav",
+			"move": "forge2k/gruntMOVE.wav",
+			"wince": "forge2k/gruntWNCE.wav",
+			"shoot": "forge2k/gruntSHOT2.wav"
 		},
-		"abilities" : {
-			"forgeMorale" : {
-				"type" : "MORALE",
-				"val" : -1,
-				"propagator" : "HERO",
-				"limiters" : [
+		"abilities": {
+			"forgeMorale": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "HERO",
+				"limiters": [
 					"noneOf",
 					{
-						"type" : "CREATURE_FACTION_LIMITER",
-						"faction" : "forge2k"
+						"type": "CREATURE_FACTION_LIMITER",
+						"faction": "forge2k"
 					}
 				],
-				"stacking" : "Forge creatures",
-				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
+				"stacking": "Forge creatures",
+				"description": "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon": "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
-			"shooter" : {
-				"type" : "SHOOTER"
+			"shooter": {
+				"type": "SHOOTER"
 			},
-			"freeshooting" : {
-				"type" : "FREE_SHOOTING"
+			"freeshooting": {
+				"type": "FREE_SHOOTING"
 			}
 		},
-		"stackExperience" : [
+		"stackExperience": [
 			{
-				"bonus" : {
-					"subtype" : "attack",
-					"type" : "PRIMARY_SKILL",
-					"valueType" : "BASE_NUMBER"
+				"bonus": {
+					"subtype": "attack",
+					"type": "PRIMARY_SKILL",
+					"valueType": "BASE_NUMBER"
 				},
-				"values" : [
+				"values": [
 					0,
 					1,
 					1,
@@ -184,12 +183,12 @@
 				]
 			},
 			{
-				"bonus" : {
-					"subtype" : "defence",
-					"type" : "PRIMARY_SKILL",
-					"valueType" : "BASE_NUMBER"
+				"bonus": {
+					"subtype": "defence",
+					"type": "PRIMARY_SKILL",
+					"valueType": "BASE_NUMBER"
 				},
-				"values" : [
+				"values": [
 					1,
 					1,
 					1,
@@ -203,11 +202,11 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
 				},
-				"values" : [
+				"values": [
 					0,
 					0,
 					0,
@@ -221,11 +220,11 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
 				},
-				"values" : [
+				"values": [
 					0,
 					0,
 					1,
@@ -239,11 +238,11 @@
 				]
 			},
 			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
 				},
-				"values" : [
+				"values": [
 					5,
 					10,
 					15,
@@ -257,10 +256,10 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "SHOTS"
+				"bonus": {
+					"type": "SHOTS"
 				},
-				"values" : [
+				"values": [
 					1,
 					1,
 					2,
@@ -274,10 +273,12 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "NO_DISTANCE_PENALTY"
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"icon": "forge2k/icons/bonusIcons/e_dist.png",
+					"description": "{Long Range}\nNo distance penalty."
 				},
-				"values" : [
+				"values": [
 					false,
 					false,
 					false,
@@ -287,6 +288,25 @@
 					false,
 					false,
 					false,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_MELEE_PENALTY",
+					"description": "{Close Combat Training}\nNo melee damage penalty.",
+					"icon": "forge2k/icons/bonusIcons/e_melee.png"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
 					true
 				]
 			}

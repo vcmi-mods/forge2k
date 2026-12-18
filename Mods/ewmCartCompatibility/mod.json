@@ -1,0 +1,16 @@
+{
+  "name": "Enhanced War Machines – Cart Armory",
+  "description": "Cart Armory also protects upgraded standard Ammo Carts, without changing upgrade offers.",
+  "author": "Forge2k compatibility audit",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "depends": [
+    "enhanced-war-machines-i"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "factions": [
+    "config/forge2k/factions.json"
+  ]
+}
