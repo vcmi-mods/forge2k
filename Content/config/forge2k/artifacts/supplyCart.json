@@ -39,19 +39,10 @@
 		},
 		"speed" : 0,
 		"abilities" : {
-			"additionalDef" : {
-				"type" : "PRIMARY_SKILL",
-				"val" : 5,
-				"subtype" : "defence",
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [
-							"MORE_DAMAGE_FROM_SPELL",
-							"spell.cartArmor2k"
-						]
-					}
-				]
+			"boosterCart" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "boosterCartAura",
+				"val" : 35
 			},
 			"warmachine" : {
 				"type" : "SIEGE_WEAPON"

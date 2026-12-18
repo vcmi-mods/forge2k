@@ -1,0 +1,52 @@
+{
+  "name": "H3Evo – mechanical compatibility",
+  "description": "Retains H3Evo balance: +3 Cyber Bloodlust, 5% skill specialties and disabled Assume Control. Removes obsolete spell effects and overlapping specialties.",
+  "author": "Forge2k compatibility audit",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "depends": [
+    "h3evo.forge2kmodifications"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "spells": [
+    "config/forge2k/spells.json"
+  ],
+  "heroes": [
+    "config/forge2k/heroes.json"
+  ],
+  "english": {
+    "translations": [
+      "translations/english.json"
+    ]
+  },
+  "polish": {
+    "translations": [
+      "translations/polish.json"
+    ]
+  },
+  "chinese": {
+    "translations": [
+      "translations/chinese.json"
+    ]
+  },
+  "russian": {
+    "translations": [
+      "translations/russian.json"
+    ]
+  },
+  "german": {
+    "translations": [
+      "translations/german.json"
+    ]
+  },
+  "factions": [
+    "config/forge2k/factions.json"
+  ],
+  "ukrainian": {
+    "translations": [
+      "translations/ukrainian.json"
+    ]
+  }
+}

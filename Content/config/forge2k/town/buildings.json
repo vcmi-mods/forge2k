@@ -101,7 +101,7 @@
 				},
 				"castle" : {
 					"name" : "Castle",
-					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth except for Juggernauts and Dreadnoughts.",
 					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
@@ -110,7 +110,7 @@
 				},
 
 				"horde2" : {
-					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth except for Juggernauts and Dreadnoughts.",
 					"name" : "Castle",
 					"cost" : {
 						"wood" : 10,
@@ -130,7 +130,7 @@
 					"mode" : "auto"
 				},
 				"horde2Upgr" : {
-					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth except for Juggernauts and Dreadnoughts.",
 					"name" : "Castle",
 					"cost" : {
 						"wood" : 10,
@@ -250,19 +250,45 @@
 					],
 					"bonuses" : [
 						{
-							"type" : "BATTLE_EVENT_TRIGGER",
-							"subtype" : "enchanted",
-							"addInfo" : {
-								"spell" : "cartArmor2k"
-							},
-							"valueType" : "BASE_NUMBER",
-							"propagator" : "PLAYER"
+							"type": "STACK_HEALTH",
+							"val": 50,
+							"valueType": "ADDITIVE_VALUE",
+							"propagator": "PLAYER",
+							"stacking": "forge2k.cartArmoryHealth",
+							"limiters": [
+								"anyOf",
+								{
+									"type": "CREATURE_TYPE_LIMITER",
+									"creature": "forge2k:supplyCart2k",
+									"includeUpgrades": true
+								},
+								{
+									"type": "CREATURE_TYPE_LIMITER",
+									"creature": "core:ammoCart",
+									"includeUpgrades": true
+								}
+							]
 						},
 						{
-							"type" : "OPENING_BATTLE_SPELL",
-							"val" : 50,
-							"subtype" : "cartRefill2k",
-							"propagator" : "PLAYER"
+							"type": "PRIMARY_SKILL",
+							"subtype": "defence",
+							"val": 10,
+							"valueType": "ADDITIVE_VALUE",
+							"propagator": "PLAYER",
+							"stacking": "forge2k.cartArmoryDefense",
+							"limiters": [
+								"anyOf",
+								{
+									"type": "CREATURE_TYPE_LIMITER",
+									"creature": "forge2k:supplyCart2k",
+									"includeUpgrades": true
+								},
+								{
+									"type": "CREATURE_TYPE_LIMITER",
+									"creature": "core:ammoCart",
+									"includeUpgrades": true
+								}
+							]
 						}
 					]
 				},
@@ -281,6 +307,7 @@
 									{
 										"duration" : "ONE_WEEK",
 										"type" : "HP_REGENERATION",
+										"icon" : "forge2k/icons/bonusIcons/e_troll.png",
 										"val" : 7,
 										"updater" : "TIMES_STACK_LEVEL"
 									}
@@ -315,38 +342,18 @@
 					],
 					"bonuses" : [
 						{
-							"type" : "PRIMARY_SKILL",
-							"subtype" : "attack",
+							"type" : "BATTLE_EVENT_TRIGGER",
+							"subtype" : "forge2k:safeguardHarness",
 							"val" : 1,
-							"propagator" : "TOWN_AND_VISITOR"
-						},
-						{
-							"type" : "PRIMARY_SKILL",
-							"subtype" : "defence",
-							"val" : 1,
-							"propagator" : "TOWN_AND_VISITOR"
-						},
-						{
-							"type" : "PRIMARY_SKILL",
-							"subtype" : "spellpower",
-							"val" : 1,
-							"propagator" : "TOWN_AND_VISITOR"
-						},
-						{
-							"type" : "LUCK",
-							"val" : 1,
-							"propagator" : "TOWN_AND_VISITOR"
-						},
-						{
-							"type" : "CHANGES_SPELL_COST_FOR_ALLY",
-							"val" : 1,
-							"propagator" : "TOWN_AND_VISITOR"
+							"propagator" : "TOWN_AND_VISITOR",
+							"hidden" : true
 						}
 					]
 				},
 				"grail" : {
 					"description" : "The presence of the Energy Coil increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, and summons a bolt of energy to strike your enemies at the start of every battle. This spell will also appear in every hero's spellbook.",
 					"name" : "Energy Coil",
+					"produce" : { "gold" : 5000 },
 					"bonuses" : [
 						{
 							"type" : "SPELL",

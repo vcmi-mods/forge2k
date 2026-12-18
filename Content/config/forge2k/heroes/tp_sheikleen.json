@@ -1,67 +1,55 @@
 {
-	"tp_sheikleen2k" : {
-		"class" : "technoJunk2k",
-		"female" : true,
-		"texts" : {
-			"name" : "Sheikleen",
-			"biography" : "Enigmas like Sheikleen are not uncommon in the ranks of the Heavenly Forge. She emerged one day within the chain of command and her directives won battles, so she was universally deemed a useful asset. Still, there's always an ulterior motive with these kinds of people.",
-			"specialty" : {
-				"description" : "Receives a 10% per level bonus to Intelligence skill percentage.",
-				"tooltip" : "Secondary Skill Bonus: Intelligence",
-				"name" : "Intelligence"
+	"tp_sheikleen2k": {
+		"class": "technoJunk2k",
+		"female": true,
+		"texts": {
+			"name": "Sheikleen",
+			"biography": "Enigmas like Sheikleen are not uncommon in the ranks of the Heavenly Forge. She emerged one day within the chain of command and her directives won battles, so she was universally deemed a useful asset. Still, there's always an ulterior motive with these kinds of people.",
+			"specialty": {
+				"description": "Increases the effect of Intelligence by 10% per hero level.",
+				"tooltip": "Secondary Skill Bonus: Intelligence",
+				"name": "Intelligence"
 			}
 		},
-
-		"images" : {
-			"specialtySmall" : "forge2k/heroes/sheikleen/spec-small",
-			"specialtyLarge" : "forge2k/heroes/sheikleen/spec-large",
-			"large" : "forge2k/heroes/sheikleen/portrait-large",
-			"small" : "forge2k/heroes/sheikleen/portrait-small"
+		"images": {
+			"specialtySmall": "forge2k/heroes/sheikleen/spec-small",
+			"specialtyLarge": "forge2k/heroes/sheikleen/spec-large",
+			"large": "forge2k/heroes/sheikleen/portrait-large",
+			"small": "forge2k/heroes/sheikleen/portrait-small"
 		},
-
-		"army" : [
+		"army": [
 			{
-				"creature" : "gruntSoldier2k",
-				"max" : 15,
-				"min" : 15
+				"creature": "gruntSoldier2k",
+				"max": 15,
+				"min": 15
 			},
 			{
-				"creature" : "cyberDead2k",
-				"max" : 7,
-				"min" : 7
+				"creature": "cyberDead2k",
+				"max": 7,
+				"min": 7
 			},
 			{
-				"creature" : "pyro2k",
-				"max" : 4,
-				"min" : 4
+				"creature": "pyro2k",
+				"max": 4,
+				"min": 4
 			}
 		],
-
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "intelligence"
+				"level": "basic",
+				"skill": "intelligence"
 			},
 			{
-				"level" : "basic",
-				"skill" : "wisdom"
+				"level": "basic",
+				"skill": "wisdom"
 			}
 		],
-
-		"spellbook" : [
+		"spellbook": [
 			"haste"
 		],
-
-		"specialty" : {
-			"bonuses" : {
-				"intelligence" : {
-					"targetSourceType" : "SECONDARY_SKILL",
-					"type" : "MANA_PER_KNOWLEDGE_PERCENTAGE",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 10,
-					"valueType" : "PERCENT_TO_TARGET_TYPE"
-				}
-			}
+		"specialty": {
+			"secondary": "intelligence",
+			"stepSize": 10
 		}
 	}
 }

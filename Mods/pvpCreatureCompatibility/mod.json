@@ -1,0 +1,16 @@
+{
+  "name": "PvP Balance – Cyber Bloodlust",
+  "description": "Keeps PvP +3 attack without propagating bonuses through the victim.",
+  "author": "Forge2k compatibility audit",
+  "version": "1.0.0",
+  "modType": "Compatibility",
+  "depends": [
+    "pvp-balance.creatures.forge2kcreatures"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "spells": [
+    "config/forge2k/spells.json"
+  ]
+}

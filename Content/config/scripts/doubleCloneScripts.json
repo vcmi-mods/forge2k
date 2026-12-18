@@ -1,0 +1,32 @@
+{
+	"doubleCloneEffect": {
+		"implements": "spellEffect",
+		"script": "forge2k/doubleCloneEffect",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"maxTier": {
+					"type": "integer"
+				},
+				"indirect": {},
+				"optional": {}
+			},
+			"required": [
+				"maxTier"
+			],
+			"additionalProperties": false
+		}
+	},
+	"doubleCloneGuard": {
+		"implements": "battleEvent",
+		"script": "forge2k/doubleCloneGuard",
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "",
+		"priority": 1000
+	}
+}

@@ -7,112 +7,112 @@
 					"x" : 200,
 					"y" : 15,
 					"z" : 4,
-					"border" : "forge2k/town-screen/buildings-border/TOELmag2.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELmag2.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELMag2.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELMag2.png"
 				},
 				"mageGuild2" : {
 					"animation" : "forge2k/town-screen/buildings/TBELmag4.def",
 					"x" : 200,
 					"y" : 15,
 					"z" : 4,
-					"border" : "forge2k/town-screen/buildings-border/TOELmag4.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELmag4.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELMag4.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELMag4.png"
 				},
 				"mageGuild3" : {
 					"animation" : "forge2k/town-screen/buildings/TBELmag5.def",
 					"x" : 200,
 					"y" : 15,
 					"z" : 4,
-					"border" : "forge2k/town-screen/buildings-border/TOELmag5.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELmag5.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELMag5.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELMag5.png"
 				},
 
-				//				"tavern" :         { "animation" : "forge2k/town-screen/buildings/TBELtvrn.def", "x" : 312, "y" : 275,  "z" : 18,  "border" : "forge2k/town-screen/buildings-border/TOELtvrn.bmp", "area" : "forge2k/town-screen/buildings-area/TZELtvrn.bmp" },
-				//				"tavern" :         { "animation" : "forge2k/town-screen/buildings/TBELtvrn.def", "x" : 325, "y" : 274,  "z" : 18,  "border" : "forge2k/town-screen/buildings-border/TOELtvrn.bmp", "area" : "forge2k/town-screen/buildings-area/TZELtvrn.bmp" },
+				//				"tavern" :         { "animation" : "forge2k/town-screen/buildings/TBELtvrn.def", "x" : 312, "y" : 275,  "z" : 18,  "border" : "forge2k/town-screen/buildings-border/TOELTvrn.png", "area" : "forge2k/town-screen/buildings-area/TZELTvrn.png" },
+				//				"tavern" :         { "animation" : "forge2k/town-screen/buildings/TBELtvrn.def", "x" : 325, "y" : 274,  "z" : 18,  "border" : "forge2k/town-screen/buildings-border/TOELTvrn.png", "area" : "forge2k/town-screen/buildings-area/TZELTvrn.png" },
 				"tavern" : {
 					"animation" : "forge2k/town-screen/buildings/TBELtvrn.def",
 					"x" : 400,
 					"y" : 274,
 					"z" : 18,
-					"border" : "forge2k/town-screen/buildings-border/TOELtvrn.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELtvrn.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELTvrn.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELTvrn.png"
 				},
 
-				//				"shipyard" :       { "animation" : "forge2k/town-screen/buildings/TBELdock.def", "x" : 0, "y" : 0,  "z" : 0,  "border" : "forge2k/town-screen/buildings-border/TOELdock.bmp", "area" : "forge2k/town-screen/buildings-area/TZELdock.bmp" },
+				//				"shipyard" :       { "animation" : "forge2k/town-screen/buildings/TBELdock.def", "x" : 0, "y" : 0,  "z" : 0,  "border" : "forge2k/town-screen/buildings-border/TOELDock.png", "area" : "forge2k/town-screen/buildings-area/TZELDock.png" },
 
 				"fort" : {
 					"animation" : "forge2k/town-screen/buildings/TBELcstl.def",
 					"x" : 538,
 					"y" : 0,
 					"z" : 6,
-					"border" : "forge2k/town-screen/buildings-border/TOELcstl.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELcstl.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELcstl.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELCstl.png"
 				},
 				"citadel" : {
 					"animation" : "forge2k/town-screen/buildings/TBELcas2.def",
 					"x" : 538,
 					"y" : 0,
 					"z" : 6,
-					"border" : "forge2k/town-screen/buildings-border/TOELcas2.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELcas2.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELCas2.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELCas2.png"
 				},
 				"castle" : {
 					"animation" : "forge2k/town-screen/buildings/TBELcas3.def",
 					"x" : 538,
 					"y" : 0,
 					"z" : 6,
-					"border" : "forge2k/town-screen/buildings-border/TOELcas3.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELcas3.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELCas3.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELCas3.png"
 				},
 				"villageHall" : {
 					"animation" : "forge2k/town-screen/buildings/TBELhall.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "forge2k/town-screen/buildings-border/TOELhall.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELhall.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELHall.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELHall.png"
 				},
 				"townHall" : {
 					"animation" : "forge2k/town-screen/buildings/TBELhal2.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "forge2k/town-screen/buildings-border/TOELhal2.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELhal2.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELHal2.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELHal2.png"
 				},
 				"cityHall" : {
 					"animation" : "forge2k/town-screen/buildings/TBELhal3.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "forge2k/town-screen/buildings-border/TOELhal3.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELhal3.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELHal3.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELHal3.png"
 				},
 				"capitol" : {
 					"animation" : "forge2k/town-screen/buildings/TBELhal4.def",
 					"x" : 0,
 					"y" : 0,
 					"z" : 3,
-					"border" : "forge2k/town-screen/buildings-border/TOELhal3.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELhal3.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELHal3.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELHal3.png"
 				},
-				//				"marketplace" :    { "animation" : "forge2k/town-screen/buildings/TBELmark.def", "x" : 0, "y" : 254, "z" : 20,  "border" : "forge2k/town-screen/buildings-border/TOELmark.bmp", "area" : "forge2k/town-screen/buildings-area/TZELmark.bmp" },
-				//				"resourceSilo" :   {  "animation" : "forge2k/town-screen/buildings/TBELsilo.def", "x" : 0, "y" : 254, "z" : 21,  "border" : "forge2k/town-screen/buildings-border/TOELsilo.bmp", "area" : "forge2k/town-screen/buildings-area/TZELsilo.bmp" },
+				//				"marketplace" :    { "animation" : "forge2k/town-screen/buildings/TBELmark.def", "x" : 0, "y" : 254, "z" : 20,  "border" : "forge2k/town-screen/buildings-border/TOELMark.png", "area" : "forge2k/town-screen/buildings-area/TZELMark.png" },
+				//				"resourceSilo" :   {  "animation" : "forge2k/town-screen/buildings/TBELsilo.def", "x" : 0, "y" : 254, "z" : 21,  "border" : "forge2k/town-screen/buildings-border/TOELSilo.png", "area" : "forge2k/town-screen/buildings-area/TZELSilo.png" },
 				"marketplace" : {
 					"animation" : "forge2k/town-screen/buildings/TBELmark.def",
 					"x" : 0,
 					"y" : 240,
 					"z" : 20,
-					"border" : "forge2k/town-screen/buildings-border/TOELmark.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELmark.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELMark.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELMark.png"
 				},
 				"resourceSilo" : {
 					"animation" : "forge2k/town-screen/buildings/TBELsilo.def",
 					"x" : 0,
 					"y" : 240,
 					"z" : 21,
-					"border" : "forge2k/town-screen/buildings-border/TOELsilo.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELsilo.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELSilo.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELSilo.png"
 				},
 
 				"blacksmith" : {
@@ -120,24 +120,24 @@
 					"x" : 252,
 					"y" : 77,
 					"z" : 3,
-					"border" : "forge2k/town-screen/buildings-border/TOELblak.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELblak.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELBlak.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELBlak.png"
 				},
 				"special3" : {
 					"animation" : "forge2k/town-screen/buildings/SGbolster.def",
 					"x" : 562,
 					"y" : 254,
 					"z" : 7,
-					"border" : "forge2k/town-screen/buildings-border/f2k_bolb.bmp",
-					"area" : "forge2k/town-screen/buildings-area/f2k_bola.bmp"
+					"border" : "forge2k/town-screen/buildings-border/f2k_bolb.png",
+					"area" : "forge2k/town-screen/buildings-area/f2k_bola.png"
 				},
 				"horde1" : {
 					"animation" : "forge2k/town-screen/buildings/TBELhrd1.def",
 					"x" : 565,
 					"y" : 322,
 					"z" : 13,
-					"border" : "forge2k/town-screen/buildings-border/TOELhrd1.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELhrd1.bmp",
+					"border" : "forge2k/town-screen/buildings-border/TOELHrd1.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELHrd1.png",
 					"hidden" : true
 				},
 				"horde1Upgr" : {
@@ -145,8 +145,8 @@
 					"x" : 565,
 					"y" : 322,
 					"z" : 13,
-					"border" : "forge2k/town-screen/buildings-border/TOELhrd1.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELhrd1.bmp",
+					"border" : "forge2k/town-screen/buildings-border/TOELHrd1.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELHrd1.png",
 					"hidden" : true,
 					"builds" : "horde1"
 				},
@@ -156,8 +156,8 @@
 					"x" : 538,
 					"y" : 0,
 					"z" : 6,
-					"border" : "forge2k/town-screen/buildings-border/TOELcas3.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELcas3.bmp",
+					"border" : "forge2k/town-screen/buildings-border/TOELCas3.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELCas3.png",
 					"hidden" : true,
 					"builds" : "castle"
 				},
@@ -166,36 +166,36 @@
 					"x" : 538,
 					"y" : 0,
 					"z" : 6,
-					"border" : "forge2k/town-screen/buildings-border/TOELcas3.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELcas3.bmp",
+					"border" : "forge2k/town-screen/buildings-border/TOELCas3.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELCas3.png",
 					"hidden" : true,
 					"builds" : "castle"
 				},
 
-				//				"ship" :           { "animation" : "forge2k/town-screen/buildings/TBELboat.def", "x" : 0, "y" : 0, "z" : 0,  "border" : "forge2k/town-screen/buildings-border/TOELboat.bmp", "area" : "forge2k/town-screen/buildings-area/TZELboat.bmp", "hidden" : true },
+				//				"ship" :           { "animation" : "forge2k/town-screen/buildings/TBELboat.def", "x" : 0, "y" : 0, "z" : 0,  "border" : "forge2k/town-screen/buildings-border/TOELBoat.png", "area" : "forge2k/town-screen/buildings-area/TZELBoat.png", "hidden" : true },
 				"special2" : {
 					"animation" : "forge2k/town-screen/buildings/Nanomed.def",
 					"x" : 509,
 					"y" : 277,
 					"z" : 6,
-					"border" : "forge2k/town-screen/buildings-border/f2k_nanb.bmp",
-					"area" : "forge2k/town-screen/buildings-area/f2k_nana.bmp"
+					"border" : "forge2k/town-screen/buildings-border/f2k_nanb.png",
+					"area" : "forge2k/town-screen/buildings-area/f2k_nana.png"
 				},
 				"special1" : {
 					"animation" : "forge2k/town-screen/buildings/Carmory.def",
 					"x" : 380,
 					"y" : 131,
 					"z" : 2,
-					"border" : "forge2k/town-screen/buildings-border/f2k_armb.bmp",
-					"area" : "forge2k/town-screen/buildings-area/f2k_arma.bmp"
+					"border" : "forge2k/town-screen/buildings-border/f2k_armb.png",
+					"area" : "forge2k/town-screen/buildings-area/f2k_arma.png"
 				},
 				"grail" : {
 					"animation" : "forge2k/town-screen/buildings/TBELholy.def",
 					"x" : 427,
 					"y" : 30,
 					"z" : 1,
-					"border" : "forge2k/town-screen/buildings-border/TOELholy.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELholy.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELHoly.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELHoly.png"
 				},
 
 				"dwellingLvl1" : {
@@ -203,16 +203,16 @@
 					"x" : 668,
 					"y" : 273,
 					"z" : 12,
-					"border" : "forge2k/town-screen/buildings-border/TOELdw_0.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELdw_0.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELDw_0.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELDw_0.png"
 				},
 				"dwellingUpLvl1" : {
 					"animation" : "forge2k/town-screen/buildings/TBELup_0.def",
 					"x" : 668,
 					"y" : 273,
 					"z" : 12,
-					"border" : "forge2k/town-screen/buildings-border/TOELUp_0.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELUp_0.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELUp_0.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELUp_0.png"
 				},
 
 				"dwellingLvl2" : {
@@ -220,16 +220,16 @@
 					"x" : 445,
 					"y" : 188,
 					"z" : 8,
-					"border" : "forge2k/town-screen/buildings-border/TOELdw_1.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELdw_1.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELDw_1.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELDw_1.png"
 				},
 				"dwellingUpLvl2" : {
 					"animation" : "forge2k/town-screen/buildings/TBELup_1.def",
 					"x" : 445,
 					"y" : 188,
 					"z" : 8,
-					"border" : "forge2k/town-screen/buildings-border/TOELup_1.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELup_1.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELUp_1.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELUp_1.png"
 				},
 
 				"dwellingLvl3" : {
@@ -237,16 +237,16 @@
 					"x" : 325,
 					"y" : 175,
 					"z" : 15,
-					"border" : "forge2k/town-screen/buildings-border/TOELdw_2.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELdw_2.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELDw_2.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELDw_2.png"
 				},
 				"dwellingUpLvl3" : {
 					"animation" : "forge2k/town-screen/buildings/TBELup_2.def",
 					"x" : 325,
 					"y" : 175,
 					"z" : 15,
-					"border" : "forge2k/town-screen/buildings-border/TOELup_2.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELup_2.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELUp_2.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELUp_2.png"
 				},
 
 				"dwellingLvl4" : {
@@ -254,16 +254,16 @@
 					"x" : 509,
 					"y" : 164,
 					"z" : 7,
-					"border" : "forge2k/town-screen/buildings-border/TOELdw_3.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELdw_3.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELDw_3.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELDw_3.png"
 				},
 				"dwellingUpLvl4" : {
 					"animation" : "forge2k/town-screen/buildings/TBELup_3.def",
 					"x" : 509,
 					"y" : 164,
 					"z" : 7,
-					"border" : "forge2k/town-screen/buildings-border/TOELup_3.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELup_3.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELUp_3.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELUp_3.png"
 				},
 
 				"dwellingLvl5" : {
@@ -271,16 +271,16 @@
 					"x" : 0,
 					"y" : 242,
 					"z" : 12,
-					"border" : "forge2k/town-screen/buildings-border/TOELdw_4.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELdw_4.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELDw_4.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELDw_4.png"
 				},
 				"dwellingUpLvl5" : {
 					"animation" : "forge2k/town-screen/buildings/TBELup_4.def",
 					"x" : 0,
 					"y" : 242,
 					"z" : 12,
-					"border" : "forge2k/town-screen/buildings-border/TOELup_4.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELup_4.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELUp_4.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELUp_4.png"
 				},
 
 				"dwellingLvl6" : {
@@ -288,16 +288,16 @@
 					"x" : 188,
 					"y" : 257,
 					"z" : 16,
-					"border" : "forge2k/town-screen/buildings-border/TOELdw_5.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELdw_5.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELDw_5.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELDw_5.png"
 				},
 				"dwellingUpLvl6" : {
 					"animation" : "forge2k/town-screen/buildings/TBELup_5.def",
 					"x" : 188,
 					"y" : 257,
 					"z" : 16,
-					"border" : "forge2k/town-screen/buildings-border/TOELup_5.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELup_5.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELUp_5.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELUp_5.png"
 				},
 
 				"dwellingLvl7" : {
@@ -305,16 +305,16 @@
 					"x" : 659,
 					"y" : 181,
 					"z" : 11,
-					"border" : "forge2k/town-screen/buildings-border/TOELdw_6.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELdw_6.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELDw_6.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELDw_6.png"
 				},
 				"dwellingUpLvl7" : {
 					"animation" : "forge2k/town-screen/buildings/TBELup_6.def",
 					"x" : 659,
 					"y" : 181,
 					"z" : 11,
-					"border" : "forge2k/town-screen/buildings-border/TOELUp_6.bmp",
-					"area" : "forge2k/town-screen/buildings-area/TZELUp_6.bmp"
+					"border" : "forge2k/town-screen/buildings-border/TOELUp_6.png",
+					"area" : "forge2k/town-screen/buildings-area/TZELUp_6.png"
 				}
 			}
 		}

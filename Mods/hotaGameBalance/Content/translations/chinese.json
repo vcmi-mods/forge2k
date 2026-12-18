@@ -1,0 +1,12 @@
+{
+	"hero.forge2k.cyb_sprinter2k.specialty.description": "地精枪手和地精步兵的速度+1；英雄每达到完整的1级，基础攻击力和防御力增加10%（属性加成向上取整）。",
+	"hero.forge2k.cyb_singhell2k.specialty.description": "电锯行尸和电锯僵尸的速度+1；英雄每达到完整的2级，基础攻击力和防御力增加20%（属性加成向上取整）。",
+	"hero.forge2k.cyb_flamius2k.specialty.description": "纵火者和纵火狂的速度+1；英雄每达到完整的3级，基础攻击力和防御力增加20%（属性加成向上取整）。",
+	"hero.forge2k.cyb_rengust2k.specialty.description": "刺魔和粉碎者的速度+1；英雄每达到完整的4级，基础攻击力和防御力增加20%（属性加成向上取整）。",
+	"hero.forge2k.cyb_jules2k.specialty.description": "跳跃者和跳跃战士的速度+1；英雄每达到完整的5级，基础攻击力和防御力增加20%（属性加成向上取整）。",
+	"hero.forge2k.cyb_sunnith2k.specialty.description": "那加坦克和重型那加坦克的速度+1；英雄每达到完整的6级，基础攻击力和防御力增加20%（属性加成向上取整）。",
+	"hero.forge2k.cyb_sturm2k.specialty.description": "始终以专家级施放流星火雨。英雄每达到完整的N级，伤害增加5%，其中N为目标生物等级。",
+	"hero.forge2k.tp_agar2k.specialty.description": "施放转世重生时效果提高50%，并额外乘以随等级增长的倍率：英雄每达到完整的N级增加5%，N为目标生物等级。",
+	"hero.forge2k.tp_elthas2k.specialty.description": "施放地狱烈焰时效果提高50%，并额外乘以随等级增长的倍率：英雄每达到完整的N级增加10%，N为目标生物等级。",
+	"hero.forge2k.tp_leanne2k.specialty.description": "施放霹雳闪电时效果提高50%，并额外乘以随等级增长的倍率：英雄每达到完整的N级增加10%，N为目标生物等级。"
+}

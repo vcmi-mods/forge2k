@@ -1,0 +1,102 @@
+{
+	"forge2k:cyb_sprinter2k": {
+		"specialty": {
+			"stepSize": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of Grunts and Troopers by 1 and their base Attack and Defense by 10% for each hero level (stat bonuses rounded up)."
+			}
+		}
+	},
+	"forge2k:cyb_singhell2k": {
+		"specialty": {
+			"stepSize": 20
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of Cyber Dead and Cyber Zombies by 1 and their base Attack and Defense by 20% for every 2 full hero levels (stat bonuses rounded up)."
+			}
+		}
+	},
+	"forge2k:cyb_flamius2k": {
+		"specialty": {
+			"stepSize": 20
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of Pyros and Pyromaniacs by 1 and their base Attack and Defense by 20% for every 3 full hero levels (stat bonuses rounded up)."
+			}
+		}
+	},
+	"forge2k:cyb_rengust2k": {
+		"specialty": {
+			"stepSize": 20
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of Stingers and Bruisers by 1 and their base Attack and Defense by 20% for every 4 full hero levels (stat bonuses rounded up)."
+			}
+		}
+	},
+	"forge2k:cyb_jules2k": {
+		"specialty": {
+			"stepSize": 20
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of Jump Cadets and Jump Soldiers by 1 and their base Attack and Defense by 20% for every 5 full hero levels (stat bonuses rounded up)."
+			}
+		}
+	},
+	"forge2k:cyb_sunnith2k": {
+		"specialty": {
+			"stepSize": 20
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of Tanks and Heavy Tanks by 1 and their base Attack and Defense by 20% for every 6 full hero levels (stat bonuses rounded up)."
+			}
+		}
+	},
+	"forge2k:cyb_sturm2k": {
+		"specialty": {
+			"spellScalingVal": 5
+		},
+		"texts": {
+			"specialty": {
+				"description": "Always casts Meteor Shower at Expert mastery. Its damage increases by 5% for every full N hero levels, where N is the target creature level."
+			}
+		}
+	},
+	"forge2k:tp_agar2k": {
+		"specialty": {
+			"spellScalingVal": 5
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Resurrection with a 50% bonus to its effect, plus 5% for every full N hero levels, where N is the target creature level. These two bonuses multiply."
+			}
+		}
+	},
+	"forge2k:tp_elthas2k": {
+		"specialty": {
+			"spellScalingVal": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Inferno with a 50% bonus to its effect, plus 10% for every full N hero levels, where N is the target creature level. These two bonuses multiply."
+			}
+		}
+	},
+	"forge2k:tp_leanne2k": {
+		"specialty": {
+			"spellScalingVal": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Lightning Bolt with a 50% bonus to its effect, plus 10% for every full N hero levels, where N is the target creature level. These two bonuses multiply."
+			}
+		}
+	}
+}

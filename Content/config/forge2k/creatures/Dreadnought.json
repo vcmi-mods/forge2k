@@ -5,8 +5,8 @@
 			"min" : 2
 		},
 		"faction" : "forge2k",
-		"aiValue" : 9000,
-		"fightValue" : 7635,
+		"aiValue" : 20000,
+		"fightValue" : 16000,
 		"attack" : 40,
 		"defense" : 40,
 		"hitPoints" : 400,
@@ -27,8 +27,8 @@
 				"walk" : 1
 			},
 			"map" : "forge2k/map/dread.def",
-			"iconSmall" : "forge2k/iconsSmall/CPrS210F.bmp",
-			"iconLarge" : "forge2k/iconsBig/CPrL210B.bmp",
+			"iconSmall" : "forge2k/iconsSmall/CPRS210F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL210B.png",
 			"timeBetweenFidgets" : 1
 		},
 		"doubleWide" : true,
@@ -175,7 +175,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "BLOCKS_RETALIATION"
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nEnemies cannot retaliate against its attacks.",
+					"icon": "forge2k/icons/bonusIcons/e_retail.png"
 				},
 				"values" : [
 					false,
@@ -192,7 +194,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "DOUBLE_DAMAGE_CHANCE"
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"description": "{Double Damage}\nChance to deal double damage (%).",
+					"icon": "forge2k/icons/bonusIcons/e_double.png"
 				},
 				"values" : [
 					0,
@@ -209,12 +213,11 @@
 			},
 			{
 				"bonus" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "deathStare",
-					//					"val" : 10,
-					"addInfo" : {
-						"situation" : "melee"
-					}
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "deathStare",
+					"addInfo": {"situation": "melee"},
+					"description": "{Death Stare}\nChance of Death Stare against living enemies (%).",
+					"icon": "forge2k/icons/bonusIcons/e_death.png"
 				},
 				"values" : [
 					0,

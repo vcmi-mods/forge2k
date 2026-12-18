@@ -1,54 +1,50 @@
 {
-	"cyb_sprinter2k" : {
-		"class" : "cyborg2k",
-		"texts" : {
-			"name" : "Sprinter",
-			"biography" : "First of the Krewlod's Goblin leaders to embrace the abominable technomancy. The lure of the lethal weaponry and monstrous raids was just too enticing.",
-			"specialty" : {
-				"description" : "Increases the speed of Grunts or Troopers by 1 and their Attack and Defense skills for each level attained after 1st level.",
-				"tooltip" : "Creature Bonus: Grunts",
-				"name" : "Grunts"
+	"cyb_sprinter2k": {
+		"class": "cyborg2k",
+		"texts": {
+			"name": "Sprinter",
+			"biography": "First of the Krewlod's Goblin leaders to embrace the abominable technomancy. The lure of the lethal weaponry and monstrous raids was just too enticing.",
+			"specialty": {
+				"description": "Increases the Speed of Grunts and Troopers by 1 and their base Attack and Defense by 5% per hero level (stat bonuses rounded up).",
+				"tooltip": "Creature Bonus: Grunts",
+				"name": "Grunts"
 			}
 		},
-		"images" : {
-			"specialtySmall" : "forge2k/heroes/sprinter/spec-small",
-			"specialtyLarge" : "forge2k/heroes/sprinter/spec-large",
-			"large" : "forge2k/heroes/sprinter/portrait-large",
-			"small" : "forge2k/heroes/sprinter/portrait-small"
+		"images": {
+			"specialtySmall": "forge2k/heroes/sprinter/spec-small",
+			"specialtyLarge": "forge2k/heroes/sprinter/spec-large",
+			"large": "forge2k/heroes/sprinter/portrait-large",
+			"small": "forge2k/heroes/sprinter/portrait-small"
 		},
-
-		//"spellbook" :["magicArrow"],
-		"army" : [
+		"army": [
 			{
-				"creature" : "gruntSoldier2k",
-				"max" : 20,
-				"min" : 20
+				"creature": "gruntSoldier2k",
+				"max": 20,
+				"min": 20
 			},
 			{
-				"creature" : "gruntSoldier2k",
-				"max" : 20,
-				"min" : 20
+				"creature": "gruntSoldier2k",
+				"max": 20,
+				"min": 20
 			},
 			{
-				"creature" : "gruntSoldier2k",
-				"max" : 20,
-				"min" : 20
+				"creature": "gruntSoldier2k",
+				"max": 20,
+				"min": 20
 			}
 		],
-
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "archery"
+				"level": "basic",
+				"skill": "archery"
 			},
 			{
-				"level" : "basic",
-				"skill" : "logistics"
+				"level": "basic",
+				"skill": "logistics"
 			}
 		],
-
-		"specialty" : {
-			"creature" : "gruntSoldier2k"
+		"specialty": {
+			"creature": "gruntSoldier2k"
 		}
 	}
 }

@@ -1,0 +1,23 @@
+{
+	"assumeControlEffect": {
+		"implements": "spellEffect",
+		"script": "forge2k/assumeControlEffect",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"cumulative": {
+					"type": "boolean"
+				},
+				"bonus": {
+					"additionalProperties": {
+						"$ref": "bonusInstance.json"
+					}
+				}
+			},
+			"additionalProperties": false
+		}
+	}
+}

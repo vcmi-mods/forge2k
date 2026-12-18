@@ -1,0 +1,258 @@
+{
+  "enhanced-war-machines-i.hppcart:cartLevel2": {
+    "bonuses": {
+      "forgeAmmo_gruntSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:gruntSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_footSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:footSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_stringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:stringer2k"
+          }
+        ]
+      },
+      "forgeAmmo_bruiser2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:bruiser2k"
+          }
+        ]
+      },
+      "forgeAmmo_heavystringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:heavystringer2k"
+          }
+        ]
+      }
+    }
+  },
+  "enhanced-war-machines-i.hppcart:cartLevel3": {
+    "bonuses": {
+      "forgeAmmo_gruntSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:gruntSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_footSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:footSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_stringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:stringer2k"
+          }
+        ]
+      },
+      "forgeAmmo_bruiser2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:bruiser2k"
+          }
+        ]
+      },
+      "forgeAmmo_heavystringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:heavystringer2k"
+          }
+        ]
+      }
+    }
+  },
+  "enhanced-war-machines-i.hppcart:cartLevel4": {
+    "bonuses": {
+      "forgeAmmo_gruntSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:gruntSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_footSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:footSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_stringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:stringer2k"
+          }
+        ]
+      },
+      "forgeAmmo_bruiser2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:bruiser2k"
+          }
+        ]
+      },
+      "forgeAmmo_heavystringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:heavystringer2k"
+          }
+        ]
+      }
+    }
+  },
+  "enhanced-war-machines-i.hppcart:cartLevel5": {
+    "bonuses": {
+      "forgeAmmo_gruntSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:gruntSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_footSoldier2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:footSoldier2k"
+          }
+        ]
+      },
+      "forgeAmmo_stringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:stringer2k"
+          }
+        ]
+      },
+      "forgeAmmo_bruiser2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:bruiser2k"
+          }
+        ]
+      },
+      "forgeAmmo_heavystringer2k": {
+        "type": "SHOTS",
+        "valueType": "ADDITIVE_VALUE",
+        "val": 5,
+        "propagator": "HERO",
+        "limiters": [
+          {
+            "type": "CREATURE_TYPE_LIMITER",
+            "creature": "forge2k:heavystringer2k"
+          }
+        ]
+      }
+    }
+  }
+}

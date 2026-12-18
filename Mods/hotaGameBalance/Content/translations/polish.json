@@ -1,0 +1,12 @@
+{
+	"hero.forge2k.cyb_sprinter2k.specialty.description": "Jednostki (Piechurzy, Szturmowcy) otrzymują +1 do szybkości oraz +10% bazowego ataku i obrony za każdy poziom bohatera (premie do statystyk zaokrąglane w górę).",
+	"hero.forge2k.cyb_singhell2k.specialty.description": "Jednostki (Cyber Zwłoki, Cyber Zombie) otrzymują +1 do szybkości oraz +20% bazowego ataku i obrony za każde pełne 2 poziomy bohatera (premie do statystyk zaokrąglane w górę).",
+	"hero.forge2k.cyb_flamius2k.specialty.description": "Jednostki (Podpalacze, Piromani) otrzymują +1 do szybkości oraz +20% bazowego ataku i obrony za każde pełne 3 poziomy bohatera (premie do statystyk zaokrąglane w górę).",
+	"hero.forge2k.cyb_rengust2k.specialty.description": "Jednostki (Pacyfikatorzy, Dewastatorzy) otrzymują +1 do szybkości oraz +20% bazowego ataku i obrony za każde pełne 4 poziomy bohatera (premie do statystyk zaokrąglane w górę).",
+	"hero.forge2k.cyb_jules2k.specialty.description": "Jednostki (Podniebni Kadeci, Podniebni Oficerowie) otrzymują +1 do szybkości oraz +20% bazowego ataku i obrony za każde pełne 5 poziomów bohatera (premie do statystyk zaokrąglane w górę).",
+	"hero.forge2k.cyb_sunnith2k.specialty.description": "Jednostki (Czołgistki, Pancerne Czołgistki) otrzymują +1 do szybkości oraz +20% bazowego ataku i obrony za każde pełne 6 poziomów bohatera (premie do statystyk zaokrąglane w górę).",
+	"hero.forge2k.cyb_sturm2k.specialty.description": "Rzuca Deszcz meteorytów na poziomie eksperckim. Obrażenia rosną o 5% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem.",
+	"hero.forge2k.tp_agar2k.specialty.description": "Rzuca Wskrzeszenie z premią 50% do efektu oraz dodatkowym mnożnikiem 5% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem.",
+	"hero.forge2k.tp_elthas2k.specialty.description": "Rzuca Inferno z premią 50% do efektu oraz dodatkowym mnożnikiem 10% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem.",
+	"hero.forge2k.tp_leanne2k.specialty.description": "Rzuca Błyskawica z premią 50% do efektu oraz dodatkowym mnożnikiem 10% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem."
+}

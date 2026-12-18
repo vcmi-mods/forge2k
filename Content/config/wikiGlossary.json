@@ -1,0 +1,63 @@
+{
+  "categories": {
+    "forge2k.technology": {
+      "name": "forge2k.wiki.category"
+    }
+  },
+  "entries": {
+    "forge2k.wiki.city": {
+      "name": "forge2k.wiki.city.name",
+      "description": "forge2k.wiki.city.description",
+      "category": "forge2k.technology",
+      "order": 1
+    },
+    "forge2k.wiki.infantry": {
+      "name": "forge2k.wiki.infantry.name",
+      "description": "forge2k.wiki.infantry.description",
+      "category": "forge2k.technology",
+      "order": 2
+    },
+    "forge2k.wiki.artillery": {
+      "name": "forge2k.wiki.artillery.name",
+      "description": "forge2k.wiki.artillery.description",
+      "category": "forge2k.technology",
+      "order": 3
+    },
+    "forge2k.wiki.armor": {
+      "name": "forge2k.wiki.armor.name",
+      "description": "forge2k.wiki.armor.description",
+      "category": "forge2k.technology",
+      "order": 4
+    },
+    "forge2k.wiki.elite": {
+      "name": "forge2k.wiki.elite.name",
+      "description": "forge2k.wiki.elite.description",
+      "category": "forge2k.technology",
+      "order": 5
+    },
+    "forge2k.wiki.support": {
+      "name": "forge2k.wiki.support.name",
+      "description": "forge2k.wiki.support.description",
+      "category": "forge2k.technology",
+      "order": 6
+    },
+    "forge2k.wiki.variants": {
+      "name": "forge2k.wiki.variants.name",
+      "description": "forge2k.wiki.variants.description",
+      "category": "forge2k.technology",
+      "order": 7
+    },
+    "forge2k.wiki.spells": {
+      "name": "forge2k.wiki.spells.name",
+      "description": "forge2k.wiki.spells.description",
+      "category": "forge2k.technology",
+      "order": 8
+    },
+    "forge2k.wiki.heroes": {
+      "name": "forge2k.wiki.heroes.name",
+      "description": "forge2k.wiki.heroes.description",
+      "category": "forge2k.technology",
+      "order": 9
+    }
+  }
+}

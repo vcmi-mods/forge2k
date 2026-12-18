@@ -1,48 +1,48 @@
 {
-	"heavystringer2k" : {
-		"advMapAmount" : {
-			"max" : 12,
-			"min" : 6
+	"heavystringer2k": {
+		"advMapAmount": {
+			"max": 12,
+			"min": 6
 		},
-		"faction" : "forge2k",
-		"aiValue" : 1234,
-		"fightValue" : 1082,
-		"attack" : 20,
-		"defense" : 12,
-		"growth" : 3,
-		"hitPoints" : 80,
-		"speed" : 7,
-		"shots" : 12,
-		"cost" : {
-			"gold" : 675
+		"faction": "forge2k",
+		"aiValue": 1900,
+		"fightValue": 1400,
+		"attack": 20,
+		"defense": 12,
+		"growth": 3,
+		"hitPoints": 80,
+		"speed": 7,
+		"shots": 12,
+		"cost": {
+			"gold": 675
 		},
-		"damage" : {
-			"max" : 18,
-			"min" : 10
+		"damage": {
+			"max": 18,
+			"min": 10
 		},
-		"graphics" : {
-			"animation" : "forge2k/battle/heavystringer.def",
-			"animationTime" : {
-				"attack" : 1,
-				"idle" : 10,
-				"walk" : 1
+		"graphics": {
+			"animation": "forge2k/battle/heavystringer.def",
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
 			},
-			"map" : "forge2k/map/megabruiser.def",
-			"iconSmall" : "forge2k/iconsSmall/heavystringer.bmp",
-			"iconLarge" : "forge2k/iconsBig/heavystringer.bmp",
-			"timeBetweenFidgets" : 1,
-			"missile" : {
-				"projectile" : "forge2k/battle/projectile/lvl5shot.DEF",
-				"attackClimaxFrame" : 4,
-				"offset" : {
-					"upperX" : 25,
-					"upperY" : -86,
-					"middleX" : 47,
-					"middleY" : -69,
-					"lowerX" : 25,
-					"lowerY" : -38
+			"map": "forge2k/map/megabruiser.def",
+			"iconSmall": "forge2k/iconsSmall/heavystringer.png",
+			"iconLarge": "forge2k/iconsBig/heavystringer.png",
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"projectile": "forge2k/battle/projectile/lvl5shot.DEF",
+				"attackClimaxFrame": 4,
+				"offset": {
+					"upperX": 25,
+					"upperY": -86,
+					"middleX": 47,
+					"middleY": -69,
+					"lowerX": 25,
+					"lowerY": -38
 				},
-				"frameAngles" : [
+				"frameAngles": [
 					90,
 					72,
 					45,
@@ -58,63 +58,63 @@
 				]
 			}
 		},
-		"level" : 5,
-		"sound" : {
-			"attack" : "forge2k/stingerATTK.wav",
-			"defend" : "forge2k/stingerDFND.wav",
-			"killed" : "forge2k/stingerKILL.wav",
-			"move" : "forge2k/stingerMOVE.wav",
-			"wince" : "forge2k/stingerWNCE.wav",
-			"shoot" : "forge2k/stingerSHOT.wav"
+		"level": 5,
+		"sound": {
+			"attack": "forge2k/stingerATTK.wav",
+			"defend": "forge2k/stingerDFND.wav",
+			"killed": "forge2k/stingerKILL.wav",
+			"move": "forge2k/stingerMOVE.wav",
+			"wince": "forge2k/stingerWNCE.wav",
+			"shoot": "forge2k/stingerSHOT.wav"
 		},
-		"abilities" : {
-			"shooter" : {
-				"type" : "SHOOTER"
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
 			},
-			"absoluteShooter" : {
-				"type" : "NO_DISTANCE_PENALTY"
+			"absoluteShooter": {
+				"type": "NO_DISTANCE_PENALTY"
 			},
-			"fullmelee" : {
-				"type" : "NO_MELEE_PENALTY"
+			"fullmelee": {
+				"type": "NO_MELEE_PENALTY"
 			},
-			"forgeMorale" : {
-				"type" : "MORALE",
-				"val" : -1,
-				"propagator" : "HERO",
-				"limiters" : [
+			"forgeMorale": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "HERO",
+				"limiters": [
 					"noneOf",
 					{
-						"type" : "CREATURE_FACTION_LIMITER",
-						"faction" : "forge2k"
+						"type": "CREATURE_FACTION_LIMITER",
+						"faction": "forge2k"
 					}
 				],
-				"stacking" : "Forge creatures",
-				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
+				"stacking": "Forge creatures",
+				"description": "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon": "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
-
-			"missilePower" : {
-				"type" : "SPECIFIC_SPELL_POWER",
-				"subtype" : "meteorShower",
-				"val" : 30
+			"missilePower": {
+				"type": "SPECIFIC_SPELL_POWER",
+				"subtype": "meteorShower",
+				"val": 30
 			},
-			"missileRain" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "meteorShower",
-				"val" : 20,
-				"addInfo" : [
+			"missileRain": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "meteorShower",
+				"val": 20,
+				"addInfo": [
 					0,
-					1
+					1,
+					-1
 				]
 			}
 		},
-		"stackExperience" : [
+		"stackExperience": [
 			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "attack"
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
 				},
-				"values" : [
+				"values": [
 					1,
 					1,
 					2,
@@ -128,11 +128,11 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "PRIMARY_SKILL",
-					"subtype" : "defence"
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
 				},
-				"values" : [
+				"values": [
 					1,
 					2,
 					3,
@@ -146,11 +146,11 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMax"
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
 				},
-				"values" : [
+				"values": [
 					1,
 					2,
 					2,
@@ -164,11 +164,11 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "CREATURE_DAMAGE",
-					"subtype" : "creatureDamageMin"
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
 				},
-				"values" : [
+				"values": [
 					0,
 					1,
 					2,
@@ -182,11 +182,11 @@
 				]
 			},
 			{
-				"bonus" : {
-					"valueType" : "PERCENT_TO_BASE",
-					"type" : "STACK_HEALTH"
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
 				},
-				"values" : [
+				"values": [
 					5,
 					10,
 					15,
@@ -200,16 +200,14 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "weakness",
-					"addInfo" : [
-						0,
-						1,
-						0
-					]
+				"bonus": {
+					"type": "SPELL_AFTER_ATTACK",
+					"subtype": "weakness",
+					"addInfo": [0, 1, 0],
+					"description": "{Weakness}\nChance to cast Weakness on attack (%).",
+					"icon": "forge2k/icons/bonusIcons/weaknessattack.png"
 				},
-				"values" : [
+				"values": [
 					7,
 					14,
 					21,
@@ -223,16 +221,14 @@
 				]
 			},
 			{
-				"bonus" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "disruptingRay",
-					"addInfo" : [
-						0,
-						1,
-						1
-					]
+				"bonus": {
+					"type": "SPELL_AFTER_ATTACK",
+					"subtype": "disruptingRay",
+					"addInfo": [0, 1, 1],
+					"description": "{Disrupting Ray}\nChance to cast Disrupting Ray after Weakness (%).",
+					"icon": "forge2k/icons/bonusIcons/disruptingattack.png"
 				},
-				"values" : [
+				"values": [
 					7,
 					14,
 					21,
@@ -244,59 +240,97 @@
 					63,
 					70
 				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"description": "{Expanded Ammunition Reserve}\nCarries additional ammunition as experience increases.",
+					"icon": "forge2k/icons/bonusIcons/e_shoot.png"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					2,
+					2,
+					2,
+					4,
+					4,
+					4,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOOTS_ALL_ADJACENT",
+					"val": 1,
+					"description": "{Fragmentation}\nNonadjacent shots also hit nearby enemies, not allies.",
+					"icon": "forge2k/icons/bonusIcons/areashot.png"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	},
-
-	"commstringer2k" : {
-		"advMapAmount" : {
-			"max" : 25,
-			"min" : 16
+	"commstringer2k": {
+		"advMapAmount": {
+			"max": 25,
+			"min": 16
 		},
-		"faction" : "forge2k",
-		"special" : true,
-		"name" : {
-			"plural" : "Stinger Captains",
-			"singular" : "Stinger Captain"
+		"faction": "forge2k",
+		"special": true,
+		"name": {
+			"plural": "Stinger Captains",
+			"singular": "Stinger Captain"
 		},
-		"aiValue" : 156,
-		"fightValue" : 130,
-		"attack" : 5,
-		"defense" : 5,
-		"growth" : 9,
-		"hitPoints" : 40,
-		"speed" : 4,
-		"shots" : 24,
-		"cost" : {
-			"gold" : 140
+		"aiValue": 156,
+		"fightValue": 130,
+		"attack": 5,
+		"defense": 5,
+		"growth": 9,
+		"hitPoints": 40,
+		"speed": 4,
+		"shots": 24,
+		"cost": {
+			"gold": 140
 		},
-		"damage" : {
-			"min" : 6,
-			"max" : 12
+		"damage": {
+			"min": 6,
+			"max": 12
 		},
-		"graphics" : {
-			"animation" : "forge2k/battle/heavystringer.def",
-			"animationTime" : {
-				"attack" : 1,
-				"idle" : 10,
-				"walk" : 1
+		"graphics": {
+			"animation": "forge2k/battle/heavystringer.def",
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
 			},
-			"map" : "forge2k/map/megabruiser.def",
-			"iconSmall" : "forge2k/iconsSmall/heavystringer.bmp",
-			"iconLarge" : "forge2k/iconsBig/heavystringer.bmp",
-			"timeBetweenFidgets" : 1,
-			"missile" : {
-				"projectile" : "forge2k/battle/projectile/lvl5shot.DEF",
-				"attackClimaxFrame" : 4,
-				"offset" : {
-					"upperX" : 25,
-					"upperY" : -86,
-					"middleX" : 47,
-					"middleY" : -69,
-					"lowerX" : 25,
-					"lowerY" : -38
+			"map": "forge2k/map/megabruiser.def",
+			"iconSmall": "forge2k/iconsSmall/heavystringer.png",
+			"iconLarge": "forge2k/iconsBig/heavystringer.png",
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"projectile": "forge2k/battle/projectile/lvl5shot.DEF",
+				"attackClimaxFrame": 4,
+				"offset": {
+					"upperX": 25,
+					"upperY": -86,
+					"middleX": 47,
+					"middleY": -69,
+					"lowerX": 25,
+					"lowerY": -38
 				},
-				"frameAngles" : [
+				"frameAngles": [
 					90,
 					72,
 					45,
@@ -312,37 +346,37 @@
 				]
 			}
 		},
-		"level" : 0,
-		"sound" : {
-			"attack" : "forge2k/stingerATTK.wav",
-			"defend" : "forge2k/stingerDFND.wav",
-			"killed" : "forge2k/stingerKILL.wav",
-			"move" : "forge2k/stingerMOVE.wav",
-			"wince" : "forge2k/stingerWNCE.wav",
-			"shoot" : "forge2k/stingerSHOT.wav"
+		"level": 0,
+		"sound": {
+			"attack": "forge2k/stingerATTK.wav",
+			"defend": "forge2k/stingerDFND.wav",
+			"killed": "forge2k/stingerKILL.wav",
+			"move": "forge2k/stingerMOVE.wav",
+			"wince": "forge2k/stingerWNCE.wav",
+			"shoot": "forge2k/stingerSHOT.wav"
 		},
-		"abilities" : {
-			"magicResistance" : {
-				"type" : "SPELL_DAMAGE_REDUCTION",
-				"subtype" : "any",
-				"val" : 5
+		"abilities": {
+			"magicResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "any",
+				"val": 5
 			},
-			"castsAmount" : {
-				"type" : "CASTS",
-				"val" : 1
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
 			},
-			"enchant" : {
-				"type" : "CREATURE_ENCHANT_POWER",
-				"val" : 1
+			"enchant": {
+				"type": "CREATURE_ENCHANT_POWER",
+				"val": 1
 			},
-			"spellpower" : {
-				"type" : "CREATURE_SPELL_POWER",
-				"val" : 100
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
 			},
-			"canCast" : {
-				"type" : "SPELLCASTER",
-				"subtype" : "disease",
-				"val" : 3
+			"canCast": {
+				"type": "SPELLCASTER",
+				"subtype": "commanderDisease2k",
+				"val": 3
 			}
 		}
 	}
