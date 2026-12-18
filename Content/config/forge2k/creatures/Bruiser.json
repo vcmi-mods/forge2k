@@ -1,48 +1,48 @@
 {
-	"bruiser2k": {
-		"advMapAmount": {
-			"max": 14,
-			"min": 8
+	"bruiser2k" : {
+		"advMapAmount" : {
+			"max" : 14,
+			"min" : 8
 		},
-		"faction": "forge2k",
-		"aiValue": 1100,
-		"fightValue": 910,
-		"attack": 12,
-		"defense": 10,
-		"growth": 3,
-		"hitPoints": 70,
-		"shots": 12,
-		"speed": 5,
-		"cost": {
-			"gold": 700
+		"faction" : "forge2k",
+		"aiValue" : 1100,
+		"fightValue" : 910,
+		"attack" : 12,
+		"defense" : 10,
+		"growth" : 3,
+		"hitPoints" : 70,
+		"shots" : 12,
+		"speed" : 5,
+		"cost" : {
+			"gold" : 700
 		},
-		"damage": {
-			"max": 14,
-			"min": 10
+		"damage" : {
+			"max" : 14,
+			"min" : 10
 		},
-		"graphics": {
-			"animation": "forge2k/battle/CR204.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"graphics" : {
+			"animation" : "forge2k/battle/CR204.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "forge2k/map/bruiser.def",
-			"iconSmall": "forge2k/iconsSmall/CPRS204F.png",
-			"iconLarge": "forge2k/iconsBig/CPrL204B.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "forge2k/battle/projectile/lvl5shot.DEF",
-				"attackClimaxFrame": 4,
-				"offset": {
-					"upperX": 25,
-					"upperY": -86,
-					"middleX": 47,
-					"middleY": -69,
-					"lowerX": 25,
-					"lowerY": -38
+			"map" : "forge2k/map/bruiser.def",
+			"iconSmall" : "forge2k/iconsSmall/CPRS204F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL204B.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "forge2k/battle/projectile/lvl5shot.DEF",
+				"attackClimaxFrame" : 4,
+				"offset" : {
+					"upperX" : 25,
+					"upperY" : -86,
+					"middleX" : 47,
+					"middleY" : -69,
+					"lowerX" : 25,
+					"lowerY" : -38
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -58,57 +58,57 @@
 				]
 			}
 		},
-		"level": 4,
-		"sound": {
-			"attack": "forge2k/stingerATTK.wav",
-			"defend": "forge2k/stingerDFND.wav",
-			"killed": "forge2k/stingerKILL.wav",
-			"move": "forge2k/stingerMOVE.wav",
-			"wince": "forge2k/stingerWNCE.wav",
-			"shoot": "forge2k/stingerSHOT.wav"
+		"level" : 4,
+		"sound" : {
+			"attack" : "forge2k/stingerATTK.wav",
+			"defend" : "forge2k/stingerDFND.wav",
+			"killed" : "forge2k/stingerKILL.wav",
+			"move" : "forge2k/stingerMOVE.wav",
+			"wince" : "forge2k/stingerWNCE.wav",
+			"shoot" : "forge2k/stingerSHOT.wav"
 		},
-		"abilities": {
-			"forgeMorale": {
-				"type": "MORALE",
-				"val": -1,
-				"propagator": "HERO",
-				"limiters": [
+		"abilities" : {
+			"forgeMorale" : {
+				"type" : "MORALE",
+				"val" : -1,
+				"propagator" : "HERO",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "CREATURE_FACTION_LIMITER",
-						"faction": "forge2k"
+						"type" : "CREATURE_FACTION_LIMITER",
+						"faction" : "forge2k"
 					}
 				],
-				"stacking": "Forge creatures",
-				"description": "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon": "forge2k/icons/bonusIcons/cyberabo2.png"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
-			"canShoot": {
-				"type": "SHOOTER"
+			"canShoot" : {
+				"type" : "SHOOTER"
 			},
-			"missilePower": {
-				"type": "SPECIFIC_SPELL_POWER",
-				"subtype": "spell.meteorShower",
-				"val": 20
+			"missilePower" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "spell.meteorShower",
+				"val" : 20
 			},
-			"missileRain": {
-				"type": "SPELL_AFTER_ATTACK",
-				"subtype": "meteorShower",
-				"val": 20,
-				"addInfo": [
+			"missileRain" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "meteorShower",
+				"val" : 20,
+				"addInfo" : [
 					0,
 					1,
 					-1
 				]
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -122,11 +122,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -140,11 +140,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -158,11 +158,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -176,11 +176,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -194,14 +194,18 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_AFTER_ATTACK",
-					"subtype": "spell.weakness",
-					"addInfo": [0, 1, 1],
-					"description": "{Weakness}\nChance to cast Weakness on attack (%).",
-					"icon": "forge2k/icons/bonusIcons/weaknessattack.png"
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.weakness",
+					"addInfo" : [
+						0,
+						1,
+						1
+					],
+					"description" : "{Weakness}\nChance to cast Weakness on attack (%).",
+					"icon" : "forge2k/icons/bonusIcons/weaknessattack.png"
 				},
-				"values": [
+				"values" : [
 					7,
 					14,
 					21,
@@ -215,14 +219,18 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_AFTER_ATTACK",
-					"subtype": "spell.disruptingRay",
-					"addInfo": [0, 1, 2],
-					"description": "{Disrupting Ray}\nChance to cast Disrupting Ray after Weakness (%).",
-					"icon": "forge2k/icons/bonusIcons/disruptingattack.png"
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.disruptingRay",
+					"addInfo" : [
+						0,
+						1,
+						2
+					],
+					"description" : "{Disrupting Ray}\nChance to cast Disrupting Ray after Weakness (%).",
+					"icon" : "forge2k/icons/bonusIcons/disruptingattack.png"
 				},
-				"values": [
+				"values" : [
 					7,
 					14,
 					21,
@@ -236,13 +244,13 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPECIFIC_SPELL_POWER",
-					"subtype": "spell.meteorShower",
-					"description": "{Missile Payload}\nExtra Meteor Shower damage per creature.",
-					"icon": "forge2k/icons/bonusIcons/meteorshowerattack.png"
+				"bonus" : {
+					"type" : "SPECIFIC_SPELL_POWER",
+					"subtype" : "spell.meteorShower",
+					"description" : "{Missile Payload}\nExtra Meteor Shower damage per creature.",
+					"icon" : "forge2k/icons/bonusIcons/meteorshowerattack.png"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -256,13 +264,13 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "BLOCKS_RANGED_RETALIATION",
-					"val": 1,
-					"description": "{Suppressive Fire}\nPrevents ranged retaliation.",
-					"icon": "forge2k/icons/bonusIcons/rangedblock.png"
+				"bonus" : {
+					"type" : "BLOCKS_RANGED_RETALIATION",
+					"val" : 1,
+					"description" : "{Suppressive Fire}\nPrevents ranged retaliation.",
+					"icon" : "forge2k/icons/bonusIcons/rangedblock.png"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

@@ -1,19 +1,19 @@
 {
-  "name": "Hirki Plus Patch – Forge ammunition",
-  "description": "Extends Hirki’s +5 ammunition to the five Forge shooters. Booster Cart remains a separate machine in the same artifact slot. The Cart Armory also protects the HPP cart.",
-  "author": "Forge2k compatibility audit",
-  "version": "1.0.0",
-  "modType": "Compatibility",
-  "depends": [
-    "hirki-plus-patch.new ranged"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "artifacts": [
-    "config/forge2k/artifacts.json"
-  ],
-  "factions": [
-    "config/forge2k/factions.json"
-  ]
+	"name" : "Hirki Plus Patch – Forge ammunition",
+	"description" : "Extends Hirki’s +5 ammunition to the five Forge shooters. Booster Cart remains a separate machine in the same artifact slot. The Cart Armory also protects the HPP cart.",
+	"author" : "Forge2k compatibility audit",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hirki-plus-patch.new ranged"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"artifacts" : [
+		"config/forge2k/artifacts.json"
+	],
+	"factions" : [
+		"config/forge2k/factions.json"
+	]
 }

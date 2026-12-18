@@ -1,76 +1,76 @@
 {
-	"pyromaniac2k": {
-		"advMapAmount": {
-			"max": 18,
-			"min": 10
+	"pyromaniac2k" : {
+		"advMapAmount" : {
+			"max" : 18,
+			"min" : 10
 		},
-		"faction": "forge2k",
-		"aiValue": 475,
-		"fightValue": 410,
-		"attack": 11,
-		"defense": 6,
-		"hitPoints": 25,
-		"speed": 8,
-		"cost": {
-			"gold": 325
+		"faction" : "forge2k",
+		"aiValue" : 475,
+		"fightValue" : 410,
+		"attack" : 11,
+		"defense" : 6,
+		"hitPoints" : 25,
+		"speed" : 8,
+		"cost" : {
+			"gold" : 325
 		},
-		"damage": {
-			"max": 9,
-			"min": 5
+		"damage" : {
+			"max" : 9,
+			"min" : 5
 		},
-		"graphics": {
-			"animation": "forge2k/battle/CR202.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"graphics" : {
+			"animation" : "forge2k/battle/CR202.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "forge2k/map/pyro2.def",
-			"iconSmall": "forge2k/iconsSmall/CPRS202F.png",
-			"iconLarge": "forge2k/iconsBig/CPrL202B.png",
-			"timeBetweenFidgets": 1
+			"map" : "forge2k/map/pyro2.def",
+			"iconSmall" : "forge2k/iconsSmall/CPRS202F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL202B.png",
+			"timeBetweenFidgets" : 1
 		},
-		"growth": 6,
-		"level": 3,
-		"sound": {
-			"attack": "forge2k/pyroATTK.wav",
-			"defend": "forge2k/pyroDFND.wav",
-			"killed": "forge2k/pyroKILL.wav",
-			"move": "forge2k/pyroMOVE.wav",
-			"wince": "forge2k/pyroWNCE.wav"
+		"growth" : 6,
+		"level" : 3,
+		"sound" : {
+			"attack" : "forge2k/pyroATTK.wav",
+			"defend" : "forge2k/pyroDFND.wav",
+			"killed" : "forge2k/pyroKILL.wav",
+			"move" : "forge2k/pyroMOVE.wav",
+			"wince" : "forge2k/pyroWNCE.wav"
 		},
-		"abilities": {
-			"forgeMorale": {
-				"type": "MORALE",
-				"val": -1,
-				"propagator": "HERO",
-				"limiters": [
+		"abilities" : {
+			"forgeMorale" : {
+				"type" : "MORALE",
+				"val" : -1,
+				"propagator" : "HERO",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "CREATURE_FACTION_LIMITER",
-						"faction": "forge2k"
+						"type" : "CREATURE_FACTION_LIMITER",
+						"faction" : "forge2k"
 					}
 				],
-				"stacking": "Forge creatures",
-				"description": "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon": "forge2k/icons/bonusIcons/cyberabo2.png"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
-			"abilities1": {
-				"type": "TWO_HEX_ATTACK_BREATH"
+			"abilities1" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"abilities2": {
-				"type": "SPELL_DAMAGE_REDUCTION",
-				"val": 50,
-				"subtype": "fire"
+			"abilities2" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"val" : 50,
+				"subtype" : "fire"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -84,11 +84,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -102,11 +102,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageBoth"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -120,11 +120,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -138,12 +138,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "DOUBLE_DAMAGE_CHANCE",
-					"description": "{Double Damage}\nChance to deal double damage (%).",
-					"icon": "forge2k/icons/bonusIcons/e_double.png"
+				"bonus" : {
+					"type" : "DOUBLE_DAMAGE_CHANCE",
+					"description" : "{Double Damage}\nChance to deal double damage (%).",
+					"icon" : "forge2k/icons/bonusIcons/e_double.png"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -157,14 +157,14 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "fire",
-					"valueType": "ADDITIVE_VALUE",
-					"description": "{Thermal Insulation}\nExtra fire spell damage reduction (%).",
-					"icon": "forge2k/icons/bonusIcons/damage_reduction_fire.png"
+				"bonus" : {
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "fire",
+					"valueType" : "ADDITIVE_VALUE",
+					"description" : "{Thermal Insulation}\nExtra fire spell damage reduction (%).",
+					"icon" : "forge2k/icons/bonusIcons/damage_reduction_fire.png"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,

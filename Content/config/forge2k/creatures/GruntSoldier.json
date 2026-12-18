@@ -1,46 +1,46 @@
 {
-	"gruntSoldier2k": {
-		"advMapAmount": {
-			"max": 40,
-			"min": 15
+	"gruntSoldier2k" : {
+		"advMapAmount" : {
+			"max" : 40,
+			"min" : 15
 		},
-		"faction": "forge2k",
-		"aiValue": 100,
-		"fightValue": 85,
-		"attack": 5,
-		"defense": 3,
-		"hitPoints": 7,
-		"speed": 5,
-		"cost": {
-			"gold": 80
+		"faction" : "forge2k",
+		"aiValue" : 100,
+		"fightValue" : 85,
+		"attack" : 5,
+		"defense" : 3,
+		"hitPoints" : 7,
+		"speed" : 5,
+		"cost" : {
+			"gold" : 80
 		},
-		"damage": {
-			"max": 2,
-			"min": 2
+		"damage" : {
+			"max" : 2,
+			"min" : 2
 		},
-		"graphics": {
-			"animation": "forge2k/battle/CR197.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"graphics" : {
+			"animation" : "forge2k/battle/CR197.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "forge2k/map/gruntsoldier.def",
-			"iconSmall": "forge2k/iconsSmall/CPrS197F.png",
-			"iconLarge": "forge2k/iconsBig/CPrL197B.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "forge2k/battle/projectile/SHOT197.DEF",
-				"offset": {
-					"upperX": 34,
-					"upperY": -96,
-					"middleX": 50,
-					"middleY": -62,
-					"lowerX": 4,
-					"lowerY": 0
+			"map" : "forge2k/map/gruntsoldier.def",
+			"iconSmall" : "forge2k/iconsSmall/CPrS197F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL197B.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "forge2k/battle/projectile/SHOT197.DEF",
+				"offset" : {
+					"upperX" : 34,
+					"upperY" : -96,
+					"middleX" : 50,
+					"middleY" : -62,
+					"lowerX" : 4,
+					"lowerY" : 0
 				},
-				"attackClimaxFrame": 4,
-				"frameAngles": [
+				"attackClimaxFrame" : 4,
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -56,49 +56,49 @@
 				]
 			}
 		},
-		"growth": 10,
-		"horde": 6,
-		"level": 1,
-		"shots": 8,
-		"upgrades": [
+		"growth" : 10,
+		"horde" : 6,
+		"level" : 1,
+		"shots" : 8,
+		"upgrades" : [
 			"footSoldier2k"
 		],
-		"sound": {
-			"attack": "forge2k/gruntATTK.wav",
-			"defend": "forge2k/gruntDFND.wav",
-			"killed": "forge2k/gruntKILL.wav",
-			"move": "forge2k/gruntMOVE.wav",
-			"wince": "forge2k/gruntWNCE.wav",
-			"shoot": "forge2k/gruntSHOT1.wav"
+		"sound" : {
+			"attack" : "forge2k/gruntATTK.wav",
+			"defend" : "forge2k/gruntDFND.wav",
+			"killed" : "forge2k/gruntKILL.wav",
+			"move" : "forge2k/gruntMOVE.wav",
+			"wince" : "forge2k/gruntWNCE.wav",
+			"shoot" : "forge2k/gruntSHOT1.wav"
 		},
-		"abilities": {
-			"forgeMorale": {
-				"type": "MORALE",
-				"val": -1,
-				"propagator": "HERO",
-				"limiters": [
+		"abilities" : {
+			"forgeMorale" : {
+				"type" : "MORALE",
+				"val" : -1,
+				"propagator" : "HERO",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "CREATURE_FACTION_LIMITER",
-						"faction": "forge2k"
+						"type" : "CREATURE_FACTION_LIMITER",
+						"faction" : "forge2k"
 					}
 				],
-				"stacking": "Forge creatures",
-				"description": "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon": "forge2k/icons/bonusIcons/cyberabo2.png"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
-			"shooter": {
-				"type": "SHOOTER"
+			"shooter" : {
+				"type" : "SHOOTER"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL",
-					"valueType": "BASE_NUMBER"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL",
+					"valueType" : "BASE_NUMBER"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -112,12 +112,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL",
-					"valueType": "BASE_NUMBER"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL",
+					"valueType" : "BASE_NUMBER"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -131,11 +131,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -149,11 +149,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -167,11 +167,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -185,10 +185,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SHOTS"
+				"bonus" : {
+					"type" : "SHOTS"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -202,12 +202,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Calibrated Sights}\nNo distance penalty.",
-					"icon": "forge2k/icons/bonusIcons/e_dist.png"
+				"bonus" : {
+					"type" : "NO_DISTANCE_PENALTY",
+					"description" : "{Calibrated Sights}\nNo distance penalty.",
+					"icon" : "forge2k/icons/bonusIcons/e_dist.png"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -221,14 +221,14 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "ADDITIONAL_ATTACK",
-					"val": 1,
-					"effectRange": "ONLY_DISTANCE_FIGHT",
-					"description": "{Rapid Fire}\nShoots twice if ammunition permits.",
-					"icon": "forge2k/icons/bonusIcons/doubleshoot.png"
+				"bonus" : {
+					"type" : "ADDITIONAL_ATTACK",
+					"val" : 1,
+					"effectRange" : "ONLY_DISTANCE_FIGHT",
+					"description" : "{Rapid Fire}\nShoots twice if ammunition permits.",
+					"icon" : "forge2k/icons/bonusIcons/doubleshoot.png"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

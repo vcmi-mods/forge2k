@@ -1,21 +1,21 @@
 {
-  "forge2k:forge2k": {
-    "town": {
-      "buildings": {
-        "special2": {
-          "configuration": {
-            "rewards": {
-              "modify@0": {
-                "bonuses": {
-                  "modify@0": {
-                    "icon": "forge2k/icons/bonusIcons/e_troll.png"
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  }
+	"forge2k:forge2k" : {
+		"town" : {
+			"buildings" : {
+				"special2" : {
+					"configuration" : {
+						"rewards" : {
+							"modify@0" : {
+								"bonuses" : {
+									"modify@0" : {
+										"icon" : "forge2k/icons/bonusIcons/e_troll.png"
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
 }

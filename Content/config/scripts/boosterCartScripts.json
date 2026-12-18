@@ -1,13 +1,13 @@
 {
-	"boosterCartAura": {
-		"implements": "battleEvent",
-		"script": "forge2k/boosterCartAura",
-		"patches": [],
-		"schema": {
-			"properties": {},
-			"additionalProperties": false
+	"boosterCartAura" : {
+		"implements" : "battleEvent",
+		"script" : "forge2k/boosterCartAura",
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
 		},
-		"description": "{Booster Cart}\nWhile alive, grants allied shooters ${val}% bonus base damage when shooting.",
-		"priority": 100
+		"description" : "{Booster Cart}\nWhile alive, grants allied shooters ${val}% bonus base damage when shooting.",
+		"priority" : 100
 	}
 }

@@ -1,22 +1,22 @@
 {
-	"supplyCart2k": {
-		"type": [
+	"supplyCart2k" : {
+		"type" : [
 			"HERO"
 		],
-		"warMachine": "supplyCart2k",
-		"class": "SPECIAL",
-		"slot": "MACH2",
-		"value": 1500,
-		"text": {
-			"name": "Booster Cart",
-			"description": "{Booster Cart}\r\n\r\nWhile the Booster Cart survives on the battlefield, all allied shooters gain 35% base damage when shooting.",
-			"event": "Lucky you, you've found a shiny and unused Booster Cart :)"
+		"warMachine" : "supplyCart2k",
+		"class" : "SPECIAL",
+		"slot" : "MACH2",
+		"value" : 1500,
+		"text" : {
+			"name" : "Booster Cart",
+			"description" : "{Booster Cart}\r\n\r\nWhile the Booster Cart survives on the battlefield, all allied shooters gain 35% base damage when shooting.",
+			"event" : "Lucky you, you've found a shiny and unused Booster Cart :)"
 		},
-		"graphics": {
-			"image": "forge2k/artifacts/supplyCartbigart",
-			"scenarioBonus": "forge2k/artifacts/supplyCartL",
-			"map": "forge2k/map/blank"
+		"graphics" : {
+			"image" : "forge2k/artifacts/supplyCartbigart",
+			"scenarioBonus" : "forge2k/artifacts/supplyCartL",
+			"map" : "forge2k/map/blank"
 		},
-		"bonuses": {}
+		"bonuses" : {}
 	}
 }

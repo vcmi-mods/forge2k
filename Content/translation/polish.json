@@ -275,5 +275,7 @@
 	"hero.forge2k.tp_sheikleen2k.specialty.name": "Inteligencja",
 	"hero.forge2k.tp_sheikleen2k.specialty.tooltip": "Premia do umiejętności: Inteligencja",
 	"mod.name": "Niebiańska Kuźnia 2000",
-	"mod.description": "Najkuźniejsza ze wszystkich Kuźni na VCMI - Zaktualizowane miasto Niebiańskiej Kuźni, stworzone na podstawie różnych zasobów autorstwa społeczności HoMM."
+	"mod.description": "Najkuźniejsza ze wszystkich Kuźni na VCMI - Zaktualizowane miasto Niebiańskiej Kuźni, stworzone na podstawie różnych zasobów autorstwa społeczności HoMM.",
+	"mod.hotagamebalance.name": "HotA GameBalance - specjalizacje bohaterów",
+	"mod.hotagamebalance.description": "Dostosowuje skalowanie specjalizacji Forge do odpowiedników w HotA. Zachowuje unikatowe zdolności i armie Forge."
 }

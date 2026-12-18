@@ -1,46 +1,46 @@
 {
-  "name": "PvP Balance – Nanomedic",
-  "description": "Preserves the PvP 3 HP per tier Nanomedic and restores its icon and localized description.",
-  "author": "Forge2k compatibility audit",
-  "version": "1.0.0",
-  "modType": "Compatibility",
-  "depends": [
-    "pvp-balance.factions.forge2kfaction"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "factions": [
-    "config/forge2k/factions.json"
-  ],
-  "english": {
-    "translations": [
-      "translations/english.json"
-    ]
-  },
-  "polish": {
-    "translations": [
-      "translations/polish.json"
-    ]
-  },
-  "chinese": {
-    "translations": [
-      "translations/chinese.json"
-    ]
-  },
-  "russian": {
-    "translations": [
-      "translations/russian.json"
-    ]
-  },
-  "german": {
-    "translations": [
-      "translations/german.json"
-    ]
-  },
-  "ukrainian": {
-    "translations": [
-      "translations/ukrainian.json"
-    ]
-  }
+	"name" : "PvP Balance – Nanomedic",
+	"description" : "Preserves the PvP 3 HP per tier Nanomedic and restores its icon and localized description.",
+	"author" : "Forge2k compatibility audit",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"pvp-balance.factions.forge2kfaction"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"factions" : [
+		"config/forge2k/factions.json"
+	],
+	"english" : {
+		"translations" : [
+			"translations/english.json"
+		]
+	},
+	"polish" : {
+		"translations" : [
+			"translations/polish.json"
+		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translations/chinese.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translations/russian.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translations/german.json"
+		]
+	},
+	"ukrainian" : {
+		"translations" : [
+			"translations/ukrainian.json"
+		]
+	}
 }

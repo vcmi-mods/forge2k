@@ -1,46 +1,46 @@
 {
-	"stringer2k": {
-		"advMapAmount": {
-			"max": 18,
-			"min": 8
+	"stringer2k" : {
+		"advMapAmount" : {
+			"max" : 18,
+			"min" : 8
 		},
-		"faction": "forge2k",
-		"aiValue": 650,
-		"fightValue": 600,
-		"attack": 12,
-		"defense": 8,
-		"hitPoints": 50,
-		"speed": 4,
-		"cost": {
-			"gold": 550
+		"faction" : "forge2k",
+		"aiValue" : 650,
+		"fightValue" : 600,
+		"attack" : 12,
+		"defense" : 8,
+		"hitPoints" : 50,
+		"speed" : 4,
+		"cost" : {
+			"gold" : 550
 		},
-		"damage": {
-			"max": 14,
-			"min": 8
+		"damage" : {
+			"max" : 14,
+			"min" : 8
 		},
-		"graphics": {
-			"animation": "forge2k/battle/CR203.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"graphics" : {
+			"animation" : "forge2k/battle/CR203.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "forge2k/map/stringer.def",
-			"iconSmall": "forge2k/iconsSmall/CPRS203F.png",
-			"iconLarge": "forge2k/iconsBig/CPrL203B.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "forge2k/battle/projectile/shot207.DEF",
-				"attackClimaxFrame": 4,
-				"offset": {
-					"upperX": 25,
-					"upperY": -86,
-					"middleX": 47,
-					"middleY": -69,
-					"lowerX": 25,
-					"lowerY": -38
+			"map" : "forge2k/map/stringer.def",
+			"iconSmall" : "forge2k/iconsSmall/CPRS203F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL203B.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "forge2k/battle/projectile/shot207.DEF",
+				"attackClimaxFrame" : 4,
+				"offset" : {
+					"upperX" : 25,
+					"upperY" : -86,
+					"middleX" : 47,
+					"middleY" : -69,
+					"lowerX" : 25,
+					"lowerY" : -38
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -56,47 +56,47 @@
 				]
 			}
 		},
-		"growth": 3,
-		"level": 4,
-		"upgrades": [
+		"growth" : 3,
+		"level" : 4,
+		"upgrades" : [
 			"bruiser2k"
 		],
-		"shots": 6,
-		"sound": {
-			"attack": "forge2k/stingerATTK.wav",
-			"defend": "forge2k/stingerDFND.wav",
-			"killed": "forge2k/stingerKILL.wav",
-			"move": "forge2k/stingerMOVE.wav",
-			"wince": "forge2k/stingerWNCE.wav",
-			"shoot": "forge2k/stingerSHOT.wav"
+		"shots" : 6,
+		"sound" : {
+			"attack" : "forge2k/stingerATTK.wav",
+			"defend" : "forge2k/stingerDFND.wav",
+			"killed" : "forge2k/stingerKILL.wav",
+			"move" : "forge2k/stingerMOVE.wav",
+			"wince" : "forge2k/stingerWNCE.wav",
+			"shoot" : "forge2k/stingerSHOT.wav"
 		},
-		"abilities": {
-			"forgeMorale": {
-				"type": "MORALE",
-				"val": -1,
-				"propagator": "HERO",
-				"limiters": [
+		"abilities" : {
+			"forgeMorale" : {
+				"type" : "MORALE",
+				"val" : -1,
+				"propagator" : "HERO",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "CREATURE_FACTION_LIMITER",
-						"faction": "forge2k"
+						"type" : "CREATURE_FACTION_LIMITER",
+						"faction" : "forge2k"
 					}
 				],
-				"stacking": "Forge creatures",
-				"description": "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon": "forge2k/icons/bonusIcons/cyberabo2.png"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
-			"canshoot": {
-				"type": "SHOOTER"
+			"canshoot" : {
+				"type" : "SHOOTER"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -110,11 +110,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -128,11 +128,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageBoth"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -146,11 +146,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -164,14 +164,18 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_AFTER_ATTACK",
-					"subtype": "weakness",
-					"addInfo": [0, 1, 0],
-					"description": "{Weakness}\nChance to cast Weakness on attack (%).",
-					"icon": "forge2k/icons/bonusIcons/weaknessattack.png"
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "weakness",
+					"addInfo" : [
+						0,
+						1,
+						0
+					],
+					"description" : "{Weakness}\nChance to cast Weakness on attack (%).",
+					"icon" : "forge2k/icons/bonusIcons/weaknessattack.png"
 				},
-				"values": [
+				"values" : [
 					7,
 					14,
 					21,
@@ -185,14 +189,18 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_AFTER_ATTACK",
-					"subtype": "disruptingRay",
-					"addInfo": [0, 1, 1],
-					"description": "{Disrupting Ray}\nChance to cast Disrupting Ray after Weakness (%).",
-					"icon": "forge2k/icons/bonusIcons/disruptingattack.png"
+				"bonus" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "disruptingRay",
+					"addInfo" : [
+						0,
+						1,
+						1
+					],
+					"description" : "{Disrupting Ray}\nChance to cast Disrupting Ray after Weakness (%).",
+					"icon" : "forge2k/icons/bonusIcons/disruptingattack.png"
 				},
-				"values": [
+				"values" : [
 					7,
 					14,
 					21,
@@ -206,13 +214,13 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "RANGED_RETALIATION",
-					"val": 1,
-					"description": "{Counterbattery Fire}\nRetaliates at range when able to shoot.",
-					"icon": "forge2k/icons/bonusIcons/rangedcounter.png"
+				"bonus" : {
+					"type" : "RANGED_RETALIATION",
+					"val" : 1,
+					"description" : "{Counterbattery Fire}\nRetaliates at range when able to shoot.",
+					"icon" : "forge2k/icons/bonusIcons/rangedcounter.png"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -226,13 +234,13 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "NO_WALL_PENALTY",
-					"val": 1,
-					"description": "{Siege Optics}\nNo shooting penalty from walls.",
-					"icon": "forge2k/icons/bonusIcons/e_shoota.png"
+				"bonus" : {
+					"type" : "NO_WALL_PENALTY",
+					"val" : 1,
+					"description" : "{Siege Optics}\nNo shooting penalty from walls.",
+					"icon" : "forge2k/icons/bonusIcons/e_shoota.png"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

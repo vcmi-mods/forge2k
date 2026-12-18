@@ -1,30 +1,30 @@
 {
-  "cyberBloodlustAttack": {
-    "implements": "spellEffect",
-    "script": "forge2k/cyberBloodlustAttack",
-    "patches": [],
-    "schema": {
-      "properties": {
-        "type": {},
-        "indirect": {},
-        "optional": {},
-        "attackBonus": {
-          "type": "integer",
-          "minimum": 0
-        }
-      },
-      "additionalProperties": false
-    }
-  },
-  "cyberBloodlustCleanup": {
-    "implements": "battleEvent",
-    "script": "forge2k/cyberBloodlustCleanup",
-    "patches": [],
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "",
-    "priority": 100
-  }
+	"cyberBloodlustAttack" : {
+		"implements" : "spellEffect",
+		"script" : "forge2k/cyberBloodlustAttack",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"attackBonus" : {
+					"type" : "integer",
+					"minimum" : 0
+				}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"cyberBloodlustCleanup" : {
+		"implements" : "battleEvent",
+		"script" : "forge2k/cyberBloodlustCleanup",
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "",
+		"priority" : 100
+	}
 }

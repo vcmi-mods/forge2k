@@ -1,61 +1,61 @@
 {
-	"cyb_sturm2k": {
-		"class": "cyborg2k",
-		"female": false,
-		"texts": {
-			"name": "Sturm",
-			"biography": "A cruel warlord, who quickly rose in ranks thanks to his destructive skills and thirst for power. Some say that he plans to overthrow Kastore himself one day.",
-			"specialty": {
-				"description": "Always casts Meteor Shower at Expert mastery. Its damage increases by 1% for every full N hero levels, where N is the target creature level.",
-				"tooltip": "Secondary Skill Bonus: Meteor Shower",
-				"name": "Meteor Shower"
+	"cyb_sturm2k" : {
+		"class" : "cyborg2k",
+		"female" : false,
+		"texts" : {
+			"name" : "Sturm",
+			"biography" : "A cruel warlord, who quickly rose in ranks thanks to his destructive skills and thirst for power. Some say that he plans to overthrow Kastore himself one day.",
+			"specialty" : {
+				"description" : "Always casts Meteor Shower at Expert mastery. Its damage increases by 1% for every full N hero levels, where N is the target creature level.",
+				"tooltip" : "Secondary Skill Bonus: Meteor Shower",
+				"name" : "Meteor Shower"
 			}
 		},
-		"spellbook": [
+		"spellbook" : [
 			"meteorShower"
 		],
-		"images": {
-			"specialtySmall": "forge2k/heroes/sturm/spec-small",
-			"specialtyLarge": "forge2k/heroes/sturm/spec-large",
-			"large": "forge2k/heroes/sturm/portrait-large",
-			"small": "forge2k/heroes/sturm/portrait-small"
+		"images" : {
+			"specialtySmall" : "forge2k/heroes/sturm/spec-small",
+			"specialtyLarge" : "forge2k/heroes/sturm/spec-large",
+			"large" : "forge2k/heroes/sturm/portrait-large",
+			"small" : "forge2k/heroes/sturm/portrait-small"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "gruntSoldier2k",
-				"max": 15,
-				"min": 15
+				"creature" : "gruntSoldier2k",
+				"max" : 15,
+				"min" : 15
 			},
 			{
-				"creature": "cyberDead2k",
-				"max": 7,
-				"min": 7
+				"creature" : "cyberDead2k",
+				"max" : 7,
+				"min" : 7
 			},
 			{
-				"creature": "pyro2k",
-				"max": 4,
-				"min": 4
+				"creature" : "pyro2k",
+				"max" : 4,
+				"min" : 4
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "offence"
+				"level" : "basic",
+				"skill" : "offence"
 			},
 			{
-				"level": "basic",
-				"skill": "tactics"
+				"level" : "basic",
+				"skill" : "tactics"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "meteorShower",
-			"spellScalingVal": 1,
-			"bonuses": {
-				"meteorShowerMax": {
-					"subtype": "meteorShower",
-					"type": "SPELL",
-					"val": 3,
-					"valueType": "AT_LEAST"
+		"specialty" : {
+			"spellScalingPercentage" : "meteorShower",
+			"spellScalingVal" : 1,
+			"bonuses" : {
+				"meteorShowerMax" : {
+					"subtype" : "meteorShower",
+					"type" : "SPELL",
+					"val" : 3,
+					"valueType" : "AT_LEAST"
 				}
 			}
 		}

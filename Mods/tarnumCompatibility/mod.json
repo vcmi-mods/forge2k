@@ -1,16 +1,16 @@
 {
-  "name": "Tarnum – Forge upgrades",
-  "description": "Modernizes the existing Stinger and Bruiser conversion to Slugger, retaining normal upgrade costs.",
-  "author": "Forge2k compatibility audit",
-  "version": "1.0.0",
-  "modType": "Compatibility",
-  "depends": [
-    "tarnum.tarnumforge2k"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "heroes": [
-    "config/forge2k/heroes.json"
-  ]
+	"name" : "Tarnum – Forge upgrades",
+	"description" : "Modernizes the existing Stinger and Bruiser conversion to Slugger, retaining normal upgrade costs.",
+	"author" : "Forge2k compatibility audit",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"tarnum.tarnumforge2k"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"heroes" : [
+		"config/forge2k/heroes.json"
+	]
 }

@@ -1,80 +1,80 @@
 {
-	"cyberZombie2k": {
-		"advMapAmount": {
-			"max": 20,
-			"min": 12
+	"cyberZombie2k" : {
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 12
 		},
-		"faction": "forge2k",
-		"aiValue": 260,
-		"fightValue": 240,
-		"attack": 7,
-		"defense": 6,
-		"hitPoints": 25,
-		"speed": 6,
-		"cost": {
-			"gold": 185
+		"faction" : "forge2k",
+		"aiValue" : 260,
+		"fightValue" : 240,
+		"attack" : 7,
+		"defense" : 6,
+		"hitPoints" : 25,
+		"speed" : 6,
+		"cost" : {
+			"gold" : 185
 		},
-		"damage": {
-			"max": 5,
-			"min": 2
+		"damage" : {
+			"max" : 5,
+			"min" : 2
 		},
-		"graphics": {
-			"animation": "forge2k/battle/CR200.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"graphics" : {
+			"animation" : "forge2k/battle/CR200.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "forge2k/map/advCyber2.def",
-			"iconSmall": "forge2k/iconsSmall/CPRS200F.png",
-			"iconLarge": "forge2k/iconsBig/CPrL200B.png",
-			"timeBetweenFidgets": 1
+			"map" : "forge2k/map/advCyber2.def",
+			"iconSmall" : "forge2k/iconsSmall/CPRS200F.png",
+			"iconLarge" : "forge2k/iconsBig/CPrL200B.png",
+			"timeBetweenFidgets" : 1
 		},
-		"growth": 7,
-		"level": 2,
-		"sound": {
-			"attack": "forge2k/CBRGATTK.wav",
-			"defend": "forge2k/cyberDFND.wav",
-			"killed": "forge2k/CBRGDEAD.wav",
-			"move": "forge2k/cyberMOVE.wav",
-			"wince": "forge2k/CBRGWNCE.wav"
+		"growth" : 7,
+		"level" : 2,
+		"sound" : {
+			"attack" : "forge2k/CBRGATTK.wav",
+			"defend" : "forge2k/cyberDFND.wav",
+			"killed" : "forge2k/CBRGDEAD.wav",
+			"move" : "forge2k/cyberMOVE.wav",
+			"wince" : "forge2k/CBRGWNCE.wav"
 		},
-		"abilities": {
-			"dead": {
-				"type": "UNDEAD"
+		"abilities" : {
+			"dead" : {
+				"type" : "UNDEAD"
 			},
-			"forgeMorale": {
-				"type": "MORALE",
-				"val": -1,
-				"propagator": "HERO",
-				"limiters": [
+			"forgeMorale" : {
+				"type" : "MORALE",
+				"val" : -1,
+				"propagator" : "HERO",
+				"limiters" : [
 					"noneOf",
 					{
-						"type": "CREATURE_FACTION_LIMITER",
-						"faction": "forge2k"
+						"type" : "CREATURE_FACTION_LIMITER",
+						"faction" : "forge2k"
 					}
 				],
-				"stacking": "Forge creatures",
-				"description": "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon": "forge2k/icons/bonusIcons/cyberabo2.png"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
-			"blood4tehbloodgod": {
-				"type": "SPELL_BEFORE_ATTACK",
-				"val": 100,
-				"addInfo": [
+			"blood4tehbloodgod" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"val" : 100,
+				"addInfo" : [
 					0,
 					0
 				],
-				"subtype": "cyberBloodlust"
+				"subtype" : "cyberBloodlust"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -88,11 +88,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -106,11 +106,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -124,11 +124,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -142,11 +142,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -160,13 +160,13 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "FEROCITY",
-					"val": 1,
-					"description": "{Combat Frenzy}\nExtra melee attack if a kill occurs and both stacks survive.",
-					"icon": "forge2k/icons/bonusIcons/Ferocity.png"
+				"bonus" : {
+					"type" : "FEROCITY",
+					"val" : 1,
+					"description" : "{Combat Frenzy}\nExtra melee attack if a kill occurs and both stacks survive.",
+					"icon" : "forge2k/icons/bonusIcons/Ferocity.png"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

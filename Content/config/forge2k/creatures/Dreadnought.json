@@ -175,9 +175,9 @@
 			},
 			{
 				"bonus" : {
-					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemies cannot retaliate against its attacks.",
-					"icon": "forge2k/icons/bonusIcons/e_retail.png"
+					"type" : "BLOCKS_RETALIATION",
+					"description" : "{No Retaliation}\nEnemies cannot retaliate against its attacks.",
+					"icon" : "forge2k/icons/bonusIcons/e_retail.png"
 				},
 				"values" : [
 					false,
@@ -194,9 +194,9 @@
 			},
 			{
 				"bonus" : {
-					"type": "DOUBLE_DAMAGE_CHANCE",
-					"description": "{Double Damage}\nChance to deal double damage (%).",
-					"icon": "forge2k/icons/bonusIcons/e_double.png"
+					"type" : "DOUBLE_DAMAGE_CHANCE",
+					"description" : "{Double Damage}\nChance to deal double damage (%).",
+					"icon" : "forge2k/icons/bonusIcons/e_double.png"
 				},
 				"values" : [
 					0,
@@ -213,11 +213,13 @@
 			},
 			{
 				"bonus" : {
-					"type": "BATTLE_EVENT_TRIGGER",
-					"subtype": "deathStare",
-					"addInfo": {"situation": "melee"},
-					"description": "{Death Stare}\nChance of Death Stare against living enemies (%).",
-					"icon": "forge2k/icons/bonusIcons/e_death.png"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {
+						"situation" : "melee"
+					},
+					"description" : "{Death Stare}\nChance of Death Stare against living enemies (%).",
+					"icon" : "forge2k/icons/bonusIcons/e_death.png"
 				},
 				"values" : [
 					0,

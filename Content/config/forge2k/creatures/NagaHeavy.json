@@ -195,13 +195,13 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "ENEMY_DEFENCE_REDUCTION",
-					"effectRange": "ONLY_MELEE_FIGHT",
-					"description": "{Armor Piercing}\nIgnores part of enemy defense in melee (%).",
-					"icon": "forge2k/icons/bonusIcons/e_rdef.png"
+				"bonus" : {
+					"type" : "ENEMY_DEFENCE_REDUCTION",
+					"effectRange" : "ONLY_MELEE_FIGHT",
+					"description" : "{Armor Piercing}\nIgnores part of enemy defense in melee (%).",
+					"icon" : "forge2k/icons/bonusIcons/e_rdef.png"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,

@@ -1,46 +1,46 @@
 {
-  "forge2k:cyb_deckard2k": {
-    "specialty#override": {
-      "secondary": "core:armorer",
-      "stepSize": 5
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the effect of Armorer by 5% per hero level."
-      }
-    }
-  },
-  "forge2k:tp_charity2k": {
-    "specialty#override": {
-      "secondary": "core:sorcery",
-      "stepSize": 5
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the effect of Sorcery by 5% per hero level."
-      }
-    }
-  },
-  "forge2k:tp_sheikleen2k": {
-    "specialty#override": {
-      "secondary": "core:intelligence",
-      "stepSize": 5
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the effect of Intelligence by 5% per hero level."
-      }
-    }
-  },
-  "forge2k:tp_everest2k": {
-    "specialty#override": {
-      "secondary": "core:mysticism",
-      "stepSize": 5
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the effect of Mysticism by 5% per hero level."
-      }
-    }
-  }
+	"forge2k:cyb_deckard2k" : {
+		"specialty#override" : {
+			"secondary" : "core:armorer",
+			"stepSize" : 5
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the effect of Armorer by 5% per hero level."
+			}
+		}
+	},
+	"forge2k:tp_charity2k" : {
+		"specialty#override" : {
+			"secondary" : "core:sorcery",
+			"stepSize" : 5
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the effect of Sorcery by 5% per hero level."
+			}
+		}
+	},
+	"forge2k:tp_sheikleen2k" : {
+		"specialty#override" : {
+			"secondary" : "core:intelligence",
+			"stepSize" : 5
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the effect of Intelligence by 5% per hero level."
+			}
+		}
+	},
+	"forge2k:tp_everest2k" : {
+		"specialty#override" : {
+			"secondary" : "core:mysticism",
+			"stepSize" : 5
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the effect of Mysticism by 5% per hero level."
+			}
+		}
+	}
 }

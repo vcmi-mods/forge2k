@@ -250,43 +250,43 @@
 					],
 					"bonuses" : [
 						{
-							"type": "STACK_HEALTH",
-							"val": 50,
-							"valueType": "ADDITIVE_VALUE",
-							"propagator": "PLAYER",
-							"stacking": "forge2k.cartArmoryHealth",
-							"limiters": [
+							"type" : "STACK_HEALTH",
+							"val" : 50,
+							"valueType" : "ADDITIVE_VALUE",
+							"propagator" : "PLAYER",
+							"stacking" : "forge2k.cartArmoryHealth",
+							"limiters" : [
 								"anyOf",
 								{
-									"type": "CREATURE_TYPE_LIMITER",
-									"creature": "forge2k:supplyCart2k",
-									"includeUpgrades": true
+									"type" : "CREATURE_TYPE_LIMITER",
+									"creature" : "forge2k:supplyCart2k",
+									"includeUpgrades" : true
 								},
 								{
-									"type": "CREATURE_TYPE_LIMITER",
-									"creature": "core:ammoCart",
-									"includeUpgrades": true
+									"type" : "CREATURE_TYPE_LIMITER",
+									"creature" : "core:ammoCart",
+									"includeUpgrades" : true
 								}
 							]
 						},
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype": "defence",
-							"val": 10,
-							"valueType": "ADDITIVE_VALUE",
-							"propagator": "PLAYER",
-							"stacking": "forge2k.cartArmoryDefense",
-							"limiters": [
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "defence",
+							"val" : 10,
+							"valueType" : "ADDITIVE_VALUE",
+							"propagator" : "PLAYER",
+							"stacking" : "forge2k.cartArmoryDefense",
+							"limiters" : [
 								"anyOf",
 								{
-									"type": "CREATURE_TYPE_LIMITER",
-									"creature": "forge2k:supplyCart2k",
-									"includeUpgrades": true
+									"type" : "CREATURE_TYPE_LIMITER",
+									"creature" : "forge2k:supplyCart2k",
+									"includeUpgrades" : true
 								},
 								{
-									"type": "CREATURE_TYPE_LIMITER",
-									"creature": "core:ammoCart",
-									"includeUpgrades": true
+									"type" : "CREATURE_TYPE_LIMITER",
+									"creature" : "core:ammoCart",
+									"includeUpgrades" : true
 								}
 							]
 						}
@@ -353,7 +353,9 @@
 				"grail" : {
 					"description" : "The presence of the Energy Coil increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, and summons a bolt of energy to strike your enemies at the start of every battle. This spell will also appear in every hero's spellbook.",
 					"name" : "Energy Coil",
-					"produce" : { "gold" : 5000 },
+					"produce" : {
+						"gold" : 5000
+					},
 					"bonuses" : [
 						{
 							"type" : "SPELL",

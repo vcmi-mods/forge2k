@@ -1,67 +1,67 @@
 {
-  "forge2k:forge2k": {
-    "town": {
-      "buildings": {
-        "special1": {
-          "bonuses": {
-            "appendItems": [
-              {
-                "type": "STACK_HEALTH",
-                "val": 50,
-                "valueType": "ADDITIVE_VALUE",
-                "propagator": "PLAYER",
-                "stacking": "forge2k.cartArmoryHealth",
-                "limiters": [
-                  "anyOf",
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel2"
-                  },
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel3"
-                  },
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel4"
-                  },
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel5"
-                  }
-                ]
-              },
-              {
-                "type": "PRIMARY_SKILL",
-                "subtype": "defence",
-                "val": 10,
-                "valueType": "ADDITIVE_VALUE",
-                "propagator": "PLAYER",
-                "stacking": "forge2k.cartArmoryDefense",
-                "limiters": [
-                  "anyOf",
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel2"
-                  },
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel3"
-                  },
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel4"
-                  },
-                  {
-                    "type": "CREATURE_TYPE_LIMITER",
-                    "creature": "enhanced-war-machines-i:cartLevel5"
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      }
-    }
-  }
+	"forge2k:forge2k" : {
+		"town" : {
+			"buildings" : {
+				"special1" : {
+					"bonuses" : {
+						"appendItems" : [
+							{
+								"type" : "STACK_HEALTH",
+								"val" : 50,
+								"valueType" : "ADDITIVE_VALUE",
+								"propagator" : "PLAYER",
+								"stacking" : "forge2k.cartArmoryHealth",
+								"limiters" : [
+									"anyOf",
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel2"
+									},
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel3"
+									},
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel4"
+									},
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel5"
+									}
+								]
+							},
+							{
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"val" : 10,
+								"valueType" : "ADDITIVE_VALUE",
+								"propagator" : "PLAYER",
+								"stacking" : "forge2k.cartArmoryDefense",
+								"limiters" : [
+									"anyOf",
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel2"
+									},
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel3"
+									},
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel4"
+									},
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "enhanced-war-machines-i:cartLevel5"
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		}
+	}
 }

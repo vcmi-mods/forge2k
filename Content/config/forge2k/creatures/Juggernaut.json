@@ -175,9 +175,9 @@
 			},
 			{
 				"bonus" : {
-					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemies cannot retaliate against its attacks.",
-					"icon": "forge2k/icons/bonusIcons/e_retail.png"
+					"type" : "BLOCKS_RETALIATION",
+					"description" : "{No Retaliation}\nEnemies cannot retaliate against its attacks.",
+					"icon" : "forge2k/icons/bonusIcons/e_retail.png"
 				},
 				"values" : [
 					false,
@@ -194,9 +194,9 @@
 			},
 			{
 				"bonus" : {
-					"type": "DOUBLE_DAMAGE_CHANCE",
-					"description": "{Double Damage}\nChance to deal double damage (%).",
-					"icon": "forge2k/icons/bonusIcons/e_double.png"
+					"type" : "DOUBLE_DAMAGE_CHANCE",
+					"description" : "{Double Damage}\nChance to deal double damage (%).",
+					"icon" : "forge2k/icons/bonusIcons/e_double.png"
 				},
 				"values" : [
 					0,
@@ -212,14 +212,14 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "FIRST_STRIKE",
-					"subtype": "damageTypeMelee",
-					"val": 1,
-					"description": "{Predictive Counter}\nRetaliates before a melee hit if possible.",
-					"icon": "forge2k/icons/bonusIcons/firststrike.png"
+				"bonus" : {
+					"type" : "FIRST_STRIKE",
+					"subtype" : "damageTypeMelee",
+					"val" : 1,
+					"description" : "{Predictive Counter}\nRetaliates before a melee hit if possible.",
+					"icon" : "forge2k/icons/bonusIcons/firststrike.png"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

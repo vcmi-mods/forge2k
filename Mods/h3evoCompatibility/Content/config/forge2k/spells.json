@@ -1,48 +1,48 @@
 {
-  "forge2k:cyberBloodlust": {
-    "levels#override": {
-      "base": {
-        "description": "Cybernetic Undead get filled with murderous intent when attacking living creatures.",
-        "cost": 0,
-        "power": 3,
-        "range": "0",
-        "targetModifier": {
-          "smart": false
-        },
-        "battleEffects": {
-          "blodlustEffects": {
-            "type": "forge2k:cyberBloodlustAttack",
-            "attackBonus": 3
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  },
-  "forge2k:assumeControl2k": {
-    "levels#override": {
-      "base": {
-        "cost": 0,
-        "range": "0",
-        "power": 0,
-        "description": "",
-        "targetModifier": {
-          "smart": true
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    },
-    "flags#override": {
-      "special": true,
-      "positive": true
-    },
-    "gainChance#override": {},
-    "targetCondition#override": {}
-  }
+	"forge2k:cyberBloodlust" : {
+		"levels#override" : {
+			"base" : {
+				"description" : "Cybernetic Undead get filled with murderous intent when attacking living creatures.",
+				"cost" : 0,
+				"power" : 3,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : false
+				},
+				"battleEffects" : {
+					"blodlustEffects" : {
+						"type" : "forge2k:cyberBloodlustAttack",
+						"attackBonus" : 3
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"forge2k:assumeControl2k" : {
+		"levels#override" : {
+			"base" : {
+				"cost" : 0,
+				"range" : "0",
+				"power" : 0,
+				"description" : "",
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags#override" : {
+			"special" : true,
+			"positive" : true
+		},
+		"gainChance#override" : {},
+		"targetCondition#override" : {}
+	}
 }

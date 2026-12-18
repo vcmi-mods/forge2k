@@ -1,32 +1,32 @@
 {
-	"doubleCloneEffect": {
-		"implements": "spellEffect",
-		"script": "forge2k/doubleCloneEffect",
-		"patches": [],
-		"schema": {
-			"properties": {
-				"type": {},
-				"maxTier": {
-					"type": "integer"
+	"doubleCloneEffect" : {
+		"implements" : "spellEffect",
+		"script" : "forge2k/doubleCloneEffect",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"maxTier" : {
+					"type" : "integer"
 				},
-				"indirect": {},
-				"optional": {}
+				"indirect" : {},
+				"optional" : {}
 			},
-			"required": [
+			"required" : [
 				"maxTier"
 			],
-			"additionalProperties": false
+			"additionalProperties" : false
 		}
 	},
-	"doubleCloneGuard": {
-		"implements": "battleEvent",
-		"script": "forge2k/doubleCloneGuard",
-		"patches": [],
-		"schema": {
-			"properties": {},
-			"additionalProperties": false
+	"doubleCloneGuard" : {
+		"implements" : "battleEvent",
+		"script" : "forge2k/doubleCloneGuard",
+		"patches" : [],
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
 		},
-		"description": "",
-		"priority": 1000
+		"description" : "",
+		"priority" : 1000
 	}
 }
