@@ -12,10 +12,5 @@
 	},
 	"heroes" : [
 		"config/forge2k/heroSpecialties.json"
-	],
-	"english" : {
-		"translations" : [
-			"translation/english.json"
-		]
-	}
+	]
 }
