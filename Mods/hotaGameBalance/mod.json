@@ -15,7 +15,7 @@
 	],
 	"english" : {
 		"translations" : [
-			"translations/english.json"
+			"translation/english.json"
 		]
 	}
 }
