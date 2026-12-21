@@ -5,9 +5,9 @@
 				"special2" : {
 					"configuration" : {
 						"rewards" : {
-							"modify@0" : {
+							"modify@1" : {
 								"bonuses" : {
-									"modify@0" : {
+									"modify@1" : {
 										"icon" : "forge2k/icons/bonusIcons/e_troll.png"
 									}
 								}
